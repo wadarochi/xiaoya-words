@@ -1,0 +1,3270 @@
+[
+  {
+    "id": "gz_jk_4a-1",
+    "word": "beautiful",
+    "phonetic0": "ˈbjuːtɪfl",
+    "phonetic1": "ˈbjuːtɪfl",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "美丽的；漂亮的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What beautiful flowers! Thank you.",
+        "cn": "多漂亮的花啊！谢谢你。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-2",
+    "word": "flower",
+    "phonetic0": "ˈflaʊə",
+    "phonetic1": "ˈflaʊər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "花"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "These flowers are for you.",
+        "cn": "这些花是送给你的。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-3",
+    "word": "glad",
+    "phonetic0": "ɡlæd",
+    "phonetic1": "ɡlæd",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "高兴的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I am so glad to see you!",
+        "cn": "见到你我真高兴！"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-4",
+    "word": "seat",
+    "phonetic0": "siːt",
+    "phonetic1": "siːt",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "座位"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Come on in and have a seat, please.",
+        "cn": "请进，请坐。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-5",
+    "word": "fine",
+    "phonetic0": "faɪn",
+    "phonetic1": "faɪn",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "很好的；可以的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Water is fine, thank you.",
+        "cn": "喝白开水就可以，谢谢。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-6",
+    "word": "over",
+    "phonetic0": "ˈəʊvə",
+    "phonetic1": "ˈoʊvər",
+    "trans": [
+      {
+        "pos": "adv./prep. · 四年级上册（新教材）",
+        "cn": "在那边；在……上；结束"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The bathroom is over there.",
+        "cn": "洗手间在那边。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-7",
+    "word": "bathroom",
+    "phonetic0": "ˈbɑːθruːm",
+    "phonetic1": "ˈbæθruːm",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "卫生间；浴室"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Can I use the bathroom, please?",
+        "cn": "请问我可以用一下卫生间吗？"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-8",
+    "word": "baby",
+    "phonetic0": "ˈbeɪbi",
+    "phonetic1": "ˈbeɪbi",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "婴儿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The baby is sleeping in the room.",
+        "cn": "小宝宝正在房间里睡觉。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-9",
+    "word": "problem",
+    "phonetic0": "ˈprɒbləm",
+    "phonetic1": "ˈprɑːbləm",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "问题"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "No problem! I can help you.",
+        "cn": "没问题！我可以帮你。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-10",
+    "word": "tea",
+    "phonetic0": "tiː",
+    "phonetic1": "tiː",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "茶"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Would you like a cup of tea?",
+        "cn": "您想喝一杯茶吗？"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-11",
+    "word": "around",
+    "phonetic0": "əˈraʊnd",
+    "phonetic1": "əˈraʊnd",
+    "trans": [
+      {
+        "pos": "adv./prep. · 四年级上册（新教材）",
+        "cn": "周围；到处"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me show you around my home.",
+        "cn": "让我带你参观一下我家。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-12",
+    "word": "great",
+    "phonetic0": "ɡreɪt",
+    "phonetic1": "ɡreɪt",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "极好的；很棒的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Your new home looks great!",
+        "cn": "你的新家看起来真棒！"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-13",
+    "word": "guest",
+    "phonetic0": "ɡest",
+    "phonetic1": "ɡest",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "客人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be polite when you are a guest.",
+        "cn": "做客时要有礼貌。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-14",
+    "word": "host",
+    "phonetic0": "həʊst",
+    "phonetic1": "hoʊst",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "主人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A good host makes guests feel welcome.",
+        "cn": "好主人会让客人感到宾至如归。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-15",
+    "word": "small",
+    "phonetic0": "smɔːl",
+    "phonetic1": "smɔːl",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "小的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Here is a small gift for you.",
+        "cn": "这是一份送给你的小礼物。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-16",
+    "word": "gift",
+    "phonetic0": "ɡɪft",
+    "phonetic1": "ɡɪft",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "礼物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Thank you for the lovely gift!",
+        "cn": "谢谢你送的可爱礼物！"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-17",
+    "word": "go ahead",
+    "phonetic0": "ɡəʊ əˈhed",
+    "phonetic1": "ɡoʊ əˈhed",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "请自便"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sure, go ahead and look around.",
+        "cn": "当然可以，请自便参观吧。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-18",
+    "word": "show you around",
+    "phonetic0": "ʃəʊ juː əˈraʊnd",
+    "phonetic1": "ʃoʊ juː əˈraʊnd",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "带你参观"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me show you around our new home.",
+        "cn": "让我带你参观一下我们的新家。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-19",
+    "word": "have a look",
+    "phonetic0": "hæv ə lʊk",
+    "phonetic1": "hæv ə lʊk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "看一看"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Come and have a look at these flowers.",
+        "cn": "快来看看这些漂亮的花。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-20",
+    "word": "a cup of tea",
+    "phonetic0": "ə kʌp ɒv tiː",
+    "phonetic1": "ə kʌp ʌv tiː",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "一杯茶"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Would you like a cup of tea?",
+        "cn": "您要来一杯茶吗？"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-21",
+    "word": "over there",
+    "phonetic0": "ˈəʊvə ðeə",
+    "phonetic1": "ˈoʊvər ðer",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "在那边"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The bathroom is right over there.",
+        "cn": "洗手间就在那边。"
+      }
+    ],
+    "unit": "Unit 1 · Come on In!"
+  },
+  {
+    "id": "gz_jk_4a-22",
+    "word": "yourself",
+    "phonetic0": "jɔːˈself",
+    "phonetic1": "jʊrˈself",
+    "trans": [
+      {
+        "pos": "pron. · 四年级上册（新教材）",
+        "cn": "你自己"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Help yourself to some fruit!",
+        "cn": "请随便吃点水果！"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-23",
+    "word": "rice",
+    "phonetic0": "raɪs",
+    "phonetic1": "raɪs",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "米饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Would you like some more rice?",
+        "cn": "你还要再来点米饭吗？"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-24",
+    "word": "soup",
+    "phonetic0": "suːp",
+    "phonetic1": "suːp",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "汤"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The tomato soup tastes wonderful.",
+        "cn": "西红柿汤尝起来很美味。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-25",
+    "word": "could",
+    "phonetic0": "kʊd",
+    "phonetic1": "kʊd",
+    "trans": [
+      {
+        "pos": "modal v. · 四年级上册（新教材）",
+        "cn": "可以；能"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Could you pass me the spoon, please?",
+        "cn": "请问你能把勺子递给我吗？"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-26",
+    "word": "pass",
+    "phonetic0": "pɑːs",
+    "phonetic1": "pæs",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "传递"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please pass the plate to Grandma.",
+        "cn": "请把盘子递给奶奶。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-27",
+    "word": "here",
+    "phonetic0": "hɪə",
+    "phonetic1": "hɪr",
+    "trans": [
+      {
+        "pos": "adv. · 四年级上册（新教材）",
+        "cn": "这里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Here you are!",
+        "cn": "给你！"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-28",
+    "word": "house",
+    "phonetic0": "haʊs",
+    "phonetic1": "haʊs",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "房子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Welcome to my house for dinner.",
+        "cn": "欢迎来我家吃晚饭。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-29",
+    "word": "if",
+    "phonetic0": "ɪf",
+    "phonetic1": "ɪf",
+    "trans": [
+      {
+        "pos": "conj. · 四年级上册（新教材）",
+        "cn": "如果"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tell me if you need more water.",
+        "cn": "如果你还需要水就告诉我。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-30",
+    "word": "feel",
+    "phonetic0": "fiːl",
+    "phonetic1": "fiːl",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "感觉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I feel full and happy after dinner.",
+        "cn": "晚饭后我感觉又饱又开心。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-31",
+    "word": "full",
+    "phonetic0": "fʊl",
+    "phonetic1": "fʊl",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "饱的；满的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "No more, thanks. I am full.",
+        "cn": "不用了谢谢，我已经吃饱了。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-32",
+    "word": "drop",
+    "phonetic0": "drɒp",
+    "phonetic1": "drɑːp",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "掉落"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Oops, I dropped my spoon.",
+        "cn": "哎呀，我把勺子掉地上了。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-33",
+    "word": "spoon",
+    "phonetic0": "spuːn",
+    "phonetic1": "spuːn",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "勺子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a clean spoon for the soup.",
+        "cn": "用干净的勺子喝汤。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-34",
+    "word": "floor",
+    "phonetic0": "flɔː",
+    "phonetic1": "flɔːr",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "地板"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My spoon fell on the floor.",
+        "cn": "我的勺子掉在地板上了。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-35",
+    "word": "pick",
+    "phonetic0": "pɪk",
+    "phonetic1": "pɪk",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "捡起；挑选"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me pick it up for you.",
+        "cn": "让我帮你捡起来。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-36",
+    "word": "end",
+    "phonetic0": "end",
+    "phonetic1": "end",
+    "trans": [
+      {
+        "pos": "n./v. · 四年级上册（新教材）",
+        "cn": "结束"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "At the end of the meal, we say thanks.",
+        "cn": "用餐结束时我们表示感谢。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-37",
+    "word": "really",
+    "phonetic0": "ˈrɪəli",
+    "phonetic1": "ˈriːəli",
+    "trans": [
+      {
+        "pos": "adv. · 四年级上册（新教材）",
+        "cn": "非常；真的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The chicken is really yummy!",
+        "cn": "鸡肉真的太好吃了！"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-38",
+    "word": "any",
+    "phonetic0": "ˈeni",
+    "phonetic1": "ˈeni",
+    "trans": [
+      {
+        "pos": "det./pron. · 四年级上册（新教材）",
+        "cn": "任何；一些"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Would you like any more soup?",
+        "cn": "你还想要一点汤吗？"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-39",
+    "word": "taste",
+    "phonetic0": "teɪst",
+    "phonetic1": "teɪst",
+    "trans": [
+      {
+        "pos": "v./n. · 四年级上册（新教材）",
+        "cn": "尝起来；味道"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The noodles taste great!",
+        "cn": "面条尝起来棒极了！"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-40",
+    "word": "pick it up",
+    "phonetic0": "pɪk ɪt ʌp",
+    "phonetic1": "pɪk ɪt ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "把它捡起来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I dropped my spoon. Let me pick it up.",
+        "cn": "我的勺子掉了，我把它捡起来。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-41",
+    "word": "at the end of dinner",
+    "phonetic0": "æt ði end ɒv ˈdɪnə",
+    "phonetic1": "æt ði end ʌv ˈdɪnər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "在晚餐结束时"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We say thank you at the end of dinner.",
+        "cn": "我们在晚餐结束时表达感谢。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-42",
+    "word": "try some fish",
+    "phonetic0": "traɪ sʌm fɪʃ",
+    "phonetic1": "traɪ sʌm fɪʃ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "尝尝鱼肉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please try some fish. It tastes great.",
+        "cn": "请尝尝鱼肉，味道很鲜美。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-43",
+    "word": "have some rice",
+    "phonetic0": "hæv sʌm raɪs",
+    "phonetic1": "hæv sʌm raɪs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "盛些米饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Help yourself and have some rice.",
+        "cn": "请自便，盛些米饭吧。"
+      }
+    ],
+    "unit": "Unit 2 · Help Yourself"
+  },
+  {
+    "id": "gz_jk_4a-44",
+    "word": "noodle",
+    "phonetic0": "ˈnuːdl",
+    "phonetic1": "ˈnuːdl",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "面条"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can cook egg noodles for Mum.",
+        "cn": "我会给妈妈煮鸡蛋面。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-45",
+    "word": "enjoy",
+    "phonetic0": "ɪnˈdʒɔɪ",
+    "phonetic1": "ɪnˈdʒɔɪ",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "享受；喜爱"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Enjoy your delicious meal!",
+        "cn": "请享用美味的饭菜！"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-46",
+    "word": "then",
+    "phonetic0": "ðen",
+    "phonetic1": "ðen",
+    "trans": [
+      {
+        "pos": "adv. · 四年级上册（新教材）",
+        "cn": "然后"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wash the greens, and then put them in.",
+        "cn": "洗好青菜，然后放进锅里。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-47",
+    "word": "minute",
+    "phonetic0": "ˈmɪnɪt",
+    "phonetic1": "ˈmɪnɪt",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "分钟"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Boil the noodles for three minutes.",
+        "cn": "把面条煮三分钟。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-48",
+    "word": "only",
+    "phonetic0": "ˈəʊnli",
+    "phonetic1": "ˈoʊnli",
+    "trans": [
+      {
+        "pos": "adv./adj. · 四年级上册（新教材）",
+        "cn": "只有；唯一的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It only takes ten minutes to cook.",
+        "cn": "做这道菜只需要十分钟。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-49",
+    "word": "cook",
+    "phonetic0": "kʊk",
+    "phonetic1": "kʊk",
+    "trans": [
+      {
+        "pos": "v./n. · 四年级上册（新教材）",
+        "cn": "烹饪；厨师"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I am learning to cook simple meals.",
+        "cn": "我正在学习做简单的饭菜。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-50",
+    "word": "dumpling",
+    "phonetic0": "ˈdʌmplɪŋ",
+    "phonetic1": "ˈdʌmplɪŋ",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "饺子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Put the dumplings into the hot water.",
+        "cn": "把饺子放进热水里。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-51",
+    "word": "into",
+    "phonetic0": "ˈɪntuː",
+    "phonetic1": "ˈɪntuː",
+    "trans": [
+      {
+        "pos": "prep. · 四年级上册（新教材）",
+        "cn": "到……里面"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pour clean water into the pot.",
+        "cn": "把清水倒进锅里。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-52",
+    "word": "pot",
+    "phonetic0": "pɒt",
+    "phonetic1": "pɑːt",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "锅"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The pot is very hot. Be careful!",
+        "cn": "锅非常烫，要小心！"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-53",
+    "word": "boil",
+    "phonetic0": "bɔɪl",
+    "phonetic1": "bɔɪl",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "煮沸；烧开"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wait for the water to boil first.",
+        "cn": "先等水烧开。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-54",
+    "word": "careful",
+    "phonetic0": "ˈkeəfl",
+    "phonetic1": "ˈkerfl",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "小心的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be careful with hot water and fire.",
+        "cn": "小心热水和明火。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-55",
+    "word": "hot",
+    "phonetic0": "hɒt",
+    "phonetic1": "hɑːt",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "热的；烫的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The soup is still very hot.",
+        "cn": "汤现在还很烫。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-56",
+    "word": "cold",
+    "phonetic0": "kəʊld",
+    "phonetic1": "koʊld",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "冷的；凉的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a little cold water to the pot.",
+        "cn": "往锅里加一点冷水。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-57",
+    "word": "remember",
+    "phonetic0": "rɪˈmembə",
+    "phonetic1": "rɪˈmembər",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "记得"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Remember to turn off the fire.",
+        "cn": "记得关火。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-58",
+    "word": "fire",
+    "phonetic0": "ˈfaɪə",
+    "phonetic1": "ˈfaɪər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "火"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Never play with fire in the kitchen.",
+        "cn": "千万不要在厨房玩火。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-59",
+    "word": "add the greens",
+    "phonetic0": "æd ðə ɡriːnz",
+    "phonetic1": "æd ðə ɡriːnz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "加入蔬菜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Next, add the greens to the pot.",
+        "cn": "接下来，把蔬菜放进锅里。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-60",
+    "word": "add some water",
+    "phonetic0": "æd sʌm ˈwɔːtə",
+    "phonetic1": "æd sʌm ˈwɔːtər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "加水"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "First, add some water and let it boil.",
+        "cn": "首先，加一些水把它煮开。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-61",
+    "word": "add the noodles",
+    "phonetic0": "æd ðə ˈnuːdlz",
+    "phonetic1": "æd ðə ˈnuːdlz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "加入面条"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "When the water boils, add the noodles.",
+        "cn": "水开后，加入面条。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-62",
+    "word": "wash the greens",
+    "phonetic0": "wɒʃ ðə ɡriːnz",
+    "phonetic1": "wɑːʃ ðə ɡriːnz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "洗菜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please wash the greens before cooking.",
+        "cn": "做饭前请先把菜洗干净。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-63",
+    "word": "stir the noodles",
+    "phonetic0": "stɜː ðə ˈnuːdlz",
+    "phonetic1": "stɜːr ðə ˈnuːdlz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "搅拌面条"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Stir the noodles gently for two minutes.",
+        "cn": "轻轻搅拌面条两分钟。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-64",
+    "word": "come up to the top",
+    "phonetic0": "kʌm ʌp tu ðə tɒp",
+    "phonetic1": "kʌm ʌp tu ðə tɑːp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "浮到表面"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The dumplings come up to the top when they are ready.",
+        "cn": "饺子煮熟时会浮到水面。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-65",
+    "word": "be careful with fire",
+    "phonetic0": "bi ˈkeəfl wɪð ˈfaɪə",
+    "phonetic1": "bi ˈkerfl wɪð ˈfaɪər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "小心用火"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Always be careful with fire in the kitchen.",
+        "cn": "在厨房里一定要小心用火。"
+      }
+    ],
+    "unit": "Unit 3 · I'm the Chef Today!"
+  },
+  {
+    "id": "gz_jk_4a-66",
+    "word": "kitchen",
+    "phonetic0": "ˈkɪtʃɪn",
+    "phonetic1": "ˈkɪtʃɪn",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "厨房"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I often help out in the kitchen.",
+        "cn": "我经常在厨房帮忙。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-67",
+    "word": "sweep",
+    "phonetic0": "swiːp",
+    "phonetic1": "swiːp",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "清扫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I sweep the kitchen floor after dinner.",
+        "cn": "晚饭后我扫厨房地板。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-68",
+    "word": "dish",
+    "phonetic0": "dɪʃ",
+    "phonetic1": "dɪʃ",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "盘子；菜肴"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dad helps wash the dishes.",
+        "cn": "爸爸帮忙洗盘子。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-69",
+    "word": "rubbish",
+    "phonetic0": "ˈrʌbɪʃ",
+    "phonetic1": "ˈrʌbɪʃ",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "垃圾"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Put the rubbish into the bin.",
+        "cn": "把垃圾放进垃圾桶。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-70",
+    "word": "clear",
+    "phonetic0": "klɪə",
+    "phonetic1": "klɪr",
+    "trans": [
+      {
+        "pos": "v./adj. · 四年级上册（新教材）",
+        "cn": "清理；清楚的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us clear the table together.",
+        "cn": "我们一起收拾餐桌吧。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-71",
+    "word": "chore",
+    "phonetic0": "tʃɔː",
+    "phonetic1": "tʃɔːr",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "家务"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Doing chores makes our home tidy.",
+        "cn": "做家务让我们的家整洁有序。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-72",
+    "word": "dirty",
+    "phonetic0": "ˈdɜːti",
+    "phonetic1": "ˈdɜːrti",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "脏的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wash the dirty bowls right away.",
+        "cn": "把脏碗马上洗干净。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-73",
+    "word": "well",
+    "phonetic0": "wel",
+    "phonetic1": "wel",
+    "trans": [
+      {
+        "pos": "interj./adv. · 四年级上册（新教材）",
+        "cn": "啊；好地"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Well, I can take out the rubbish.",
+        "cn": "嗯，我可以去倒垃圾。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-74",
+    "word": "bin",
+    "phonetic0": "bɪn",
+    "phonetic1": "bɪn",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "垃圾箱；箱子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The rubbish bin is near the door.",
+        "cn": "垃圾桶在门旁边。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-75",
+    "word": "because",
+    "phonetic0": "bɪˈkɒz",
+    "phonetic1": "bɪˈkɔːz",
+    "trans": [
+      {
+        "pos": "conj. · 四年级上册（新教材）",
+        "cn": "因为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I help Mum because she works hard.",
+        "cn": "我帮妈妈是因为她工作很辛苦。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-76",
+    "word": "agree",
+    "phonetic0": "əˈɡriː",
+    "phonetic1": "əˈɡriː",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "同意"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I agree! Sharing chores is fair.",
+        "cn": "我同意！分担家务很公平。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-77",
+    "word": "do chores",
+    "phonetic0": "duː tʃɔːz",
+    "phonetic1": "duː tʃɔːrz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "做家务"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I often help my parents do chores at home.",
+        "cn": "我经常在家帮父母做家务。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-78",
+    "word": "sweep the floor",
+    "phonetic0": "swiːp ðə flɔː",
+    "phonetic1": "swiːp ðə flɔːr",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "扫地"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can sweep the floor after dinner.",
+        "cn": "晚饭后我可以扫地。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-79",
+    "word": "put away the dishes",
+    "phonetic0": "pʊt əˈweɪ ðə ˈdɪʃɪz",
+    "phonetic1": "pʊt əˈweɪ ðə ˈdɪʃɪz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "收盘子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please put away the dishes after drying them.",
+        "cn": "把盘子擦干后请收起来。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-80",
+    "word": "clean the table",
+    "phonetic0": "kliːn ðə ˈteɪbl",
+    "phonetic1": "kliːn ðə ˈteɪbl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "擦桌子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me clean the table with a cloth.",
+        "cn": "让我用抹布把桌子擦干净。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-81",
+    "word": "wash the dishes",
+    "phonetic0": "wɒʃ ðə ˈdɪʃɪz",
+    "phonetic1": "wɑːʃ ðə ˈdɪʃɪz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "洗碗"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My brother and I take turns to wash the dishes.",
+        "cn": "我和哥哥轮流洗碗。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-82",
+    "word": "take out the rubbish",
+    "phonetic0": "teɪk aʊt ðə ˈrʌbɪʃ",
+    "phonetic1": "teɪk aʊt ðə ˈrʌbɪʃ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "倒垃圾"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Remember to take out the rubbish before bed.",
+        "cn": "睡前记得把垃圾倒掉。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-83",
+    "word": "clear the table",
+    "phonetic0": "klɪə ðə ˈteɪbl",
+    "phonetic1": "klɪr ðə ˈteɪbl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "收拾桌子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Can you help me clear the table?",
+        "cn": "你能帮我收拾一下桌子吗？"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-84",
+    "word": "clean up",
+    "phonetic0": "kliːn ʌp",
+    "phonetic1": "kliːn ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "打扫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us clean up the kitchen together.",
+        "cn": "我们一起把厨房打扫干净吧。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-85",
+    "word": "look dirty",
+    "phonetic0": "lʊk ˈdɜːti",
+    "phonetic1": "lʊk ˈdɜːrti",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "看起来脏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The floor looks dirty. Let us sweep it.",
+        "cn": "地板看起来脏了，我们来扫一下吧。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-86",
+    "word": "put away the leftovers",
+    "phonetic0": "pʊt əˈweɪ ðə ˈleftˌəʊvəz",
+    "phonetic1": "pʊt əˈweɪ ðə ˈleftˌoʊvərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "收拾剩菜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please put away the leftovers in the fridge.",
+        "cn": "请把剩菜收进冰箱里。"
+      }
+    ],
+    "unit": "Unit 4 · Help Out in the Kitchen"
+  },
+  {
+    "id": "gz_jk_4a-87",
+    "word": "smile",
+    "phonetic0": "smaɪl",
+    "phonetic1": "smaɪl",
+    "trans": [
+      {
+        "pos": "v./n. · 四年级上册（新教材）",
+        "cn": "微笑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She always greets us with a warm smile.",
+        "cn": "她总是带着温暖的微笑向我们打招呼。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-88",
+    "word": "open",
+    "phonetic0": "ˈəʊpən",
+    "phonetic1": "ˈoʊpən",
+    "trans": [
+      {
+        "pos": "adj./v. · 四年级上册（新教材）",
+        "cn": "开着的；打开"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please open the window for fresh air.",
+        "cn": "请打开窗户透透气。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-89",
+    "word": "cheer",
+    "phonetic0": "tʃɪə",
+    "phonetic1": "tʃɪr",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "鼓励；欢呼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My sister cheers me up when I feel sad.",
+        "cn": "我难过时姐姐会鼓励我。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-90",
+    "word": "ready",
+    "phonetic0": "ˈredi",
+    "phonetic1": "ˈredi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "准备好的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She is always ready to help others.",
+        "cn": "她总是乐于助人。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-91",
+    "word": "kind",
+    "phonetic0": "kaɪnd",
+    "phonetic1": "kaɪnd",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "友善的；和蔼的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our neighbour is very kind.",
+        "cn": "我们的邻居非常友善。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-92",
+    "word": "lot",
+    "phonetic0": "lɒt",
+    "phonetic1": "lɑːt",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "许多"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She helps me a lot with my homework.",
+        "cn": "她在作业上帮了我很多。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-93",
+    "word": "happy",
+    "phonetic0": "ˈhæpi",
+    "phonetic1": "ˈhæpi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "开心的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Helping each other makes us happy.",
+        "cn": "互相帮助让我们很开心。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-94",
+    "word": "share",
+    "phonetic0": "ʃeə",
+    "phonetic1": "ʃer",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "分享；分担"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We share our books and snacks.",
+        "cn": "我们分享彼此的书和零食。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-95",
+    "word": "hard",
+    "phonetic0": "hɑːd",
+    "phonetic1": "hɑːrd",
+    "trans": [
+      {
+        "pos": "adv./adj. · 四年级上册（新教材）",
+        "cn": "努力地；困难的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My parents work very hard every day.",
+        "cn": "我父母每天都非常努力工作。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-96",
+    "word": "animal",
+    "phonetic0": "ˈænɪml",
+    "phonetic1": "ˈænɪml",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "动物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She loves reading stories about animals.",
+        "cn": "她喜欢读关于动物的故事。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-97",
+    "word": "tell",
+    "phonetic0": "tel",
+    "phonetic1": "tel",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "告诉；讲"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Grandpa tells us funny stories.",
+        "cn": "爷爷给我们讲有趣的故事。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-98",
+    "word": "else",
+    "phonetic0": "els",
+    "phonetic1": "els",
+    "trans": [
+      {
+        "pos": "adv. · 四年级上册（新教材）",
+        "cn": "其他的；别的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What else can we do for Grandma?",
+        "cn": "我们还能为奶奶做些什么呢？"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-99",
+    "word": "him",
+    "phonetic0": "hɪm",
+    "phonetic1": "hɪm",
+    "trans": [
+      {
+        "pos": "pron. · 四年级上册（新教材）",
+        "cn": "他（宾格）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I help him carry the heavy bag.",
+        "cn": "我帮他提那个重包。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-100",
+    "word": "smile and say hi to others",
+    "phonetic0": "smaɪl ənd seɪ haɪ tu ˈʌðəz",
+    "phonetic1": "smaɪl ənd seɪ haɪ tu ˈʌðərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "微笑着和别人打招呼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She always smiles and says hi to others.",
+        "cn": "她总是微笑着和别人打招呼。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-101",
+    "word": "cheer up a friend",
+    "phonetic0": "tʃɪə ʌp ə frend",
+    "phonetic1": "tʃɪr ʌp ə frend",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "让朋友高兴起来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A kind word can cheer up a friend.",
+        "cn": "一句暖心的话能让朋友高兴起来。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-102",
+    "word": "be ready to help",
+    "phonetic0": "bi ˈredi tu help",
+    "phonetic1": "bi ˈredi tu help",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "准备好帮忙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A good classmate is always ready to help.",
+        "cn": "好同学总是随时乐于助人。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-103",
+    "word": "give a helping hand",
+    "phonetic0": "ɡɪv ə ˈhelpɪŋ hænd",
+    "phonetic1": "ɡɪv ə ˈhelpɪŋ hænd",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "帮助"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Thank you for giving me a helping hand.",
+        "cn": "谢谢你向我伸出援手。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-104",
+    "word": "ask others to join in",
+    "phonetic0": "ɑːsk ˈʌðəz tu dʒɔɪn ɪn",
+    "phonetic1": "æsk ˈʌðərz tu dʒɔɪn ɪn",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "邀请他人加入"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We can ask others to join in our game.",
+        "cn": "我们可以邀请其他人加入我们的游戏。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-105",
+    "word": "work hard",
+    "phonetic0": "wɜːk hɑːd",
+    "phonetic1": "wɜːrk hɑːrd",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "努力学习"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My best friend and I work hard every day.",
+        "cn": "我和最好的朋友每天都努力学习。"
+      }
+    ],
+    "unit": "Unit 5 · She Helps Me a Lot"
+  },
+  {
+    "id": "gz_jk_4a-106",
+    "word": "birthday",
+    "phonetic0": "ˈbɜːθdeɪ",
+    "phonetic1": "ˈbɜːrθdeɪ",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "生日"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Happy birthday to you, Mum!",
+        "cn": "妈妈，祝你生日快乐！"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-107",
+    "word": "cake",
+    "phonetic0": "keɪk",
+    "phonetic1": "keɪk",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "蛋糕"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We made a big birthday cake for Dad.",
+        "cn": "我们给爸爸做了一个大生日蛋糕。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-108",
+    "word": "spend",
+    "phonetic0": "spend",
+    "phonetic1": "spend",
+    "trans": [
+      {
+        "pos": "v. · 四年级上册（新教材）",
+        "cn": "度过；花费"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I love to spend weekends with my family.",
+        "cn": "我喜欢和家人一起度过周末。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-109",
+    "word": "sweet",
+    "phonetic0": "swiːt",
+    "phonetic1": "swiːt",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "体贴的；甜的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "That birthday card is so sweet!",
+        "cn": "那张生日贺卡真贴心！"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-110",
+    "word": "laugh",
+    "phonetic0": "lɑːf",
+    "phonetic1": "læf",
+    "trans": [
+      {
+        "pos": "v./n. · 四年级上册（新教材）",
+        "cn": "笑；大笑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We laugh and talk at the dinner table.",
+        "cn": "我们在餐桌旁有说有笑。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-111",
+    "word": "family",
+    "phonetic0": "ˈfæməli",
+    "phonetic1": "ˈfæməli",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "家庭；家人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I love my warm family.",
+        "cn": "我爱我温暖的家庭。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-112",
+    "word": "a baby sister",
+    "phonetic0": "ə ˈbeɪbi ˈsɪstə",
+    "phonetic1": "ə ˈbeɪbi ˈsɪstər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "一个小妹妹"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I have a cute baby sister at home.",
+        "cn": "我家里有一个可爱的小妹妹。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-113",
+    "word": "say nice words",
+    "phonetic0": "seɪ naɪs wɜːdz",
+    "phonetic1": "seɪ naɪs wɜːrdz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "说赞美的话"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We say nice words to show love to our family.",
+        "cn": "我们说温暖赞美的话来表达对家人的爱。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-114",
+    "word": "give a gift",
+    "phonetic0": "ɡɪv ə ɡɪft",
+    "phonetic1": "ɡɪv ə ɡɪft",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "送礼物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I want to give a gift to my mum on her birthday.",
+        "cn": "我想在妈妈生日时送她一份礼物。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-115",
+    "word": "spend one-on-one time",
+    "phonetic0": "spend wʌn ɒn wʌn taɪm",
+    "phonetic1": "spend wʌn ɑːn wʌn taɪm",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "花时间单独陪伴"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dad likes to spend one-on-one time with me.",
+        "cn": "爸爸喜欢花时间单独陪伴我。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-116",
+    "word": "help out",
+    "phonetic0": "help aʊt",
+    "phonetic1": "help aʊt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "帮忙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Everyone in my family likes to help out.",
+        "cn": "我们家的每个人都乐意帮忙。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-117",
+    "word": "buy a birthday cake",
+    "phonetic0": "baɪ ə ˈbɜːθdeɪ keɪk",
+    "phonetic1": "baɪ ə ˈbɜːrθdeɪ keɪk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "买一个生日蛋糕"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us buy a birthday cake for Grandpa.",
+        "cn": "我们给爷爷买一个生日蛋糕吧。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-118",
+    "word": "read a book",
+    "phonetic0": "riːd ə bʊk",
+    "phonetic1": "riːd ə bʊk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "读书"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My sister and I read a book before sleep.",
+        "cn": "我和妹妹睡前一起读书。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-119",
+    "word": "cook together",
+    "phonetic0": "kʊk təˈɡeðə",
+    "phonetic1": "kʊk təˈɡeðər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "一起做饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My parents love to cook together on weekends.",
+        "cn": "我父母周末喜欢一起做饭。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-120",
+    "word": "cook birthday noodles",
+    "phonetic0": "kʊk ˈbɜːθdeɪ ˈnuːdlz",
+    "phonetic1": "kʊk ˈbɜːrθdeɪ ˈnuːdlz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "煮长寿面（生日面）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Grandma will cook birthday noodles for me.",
+        "cn": "奶奶会给我煮生日长寿面。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-121",
+    "word": "take a walk",
+    "phonetic0": "teɪk ə wɔːk",
+    "phonetic1": "teɪk ə wɔːk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "散步"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We often take a walk in the park after dinner.",
+        "cn": "我们晚饭后经常去公园散步。"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-122",
+    "word": "sing a song",
+    "phonetic0": "sɪŋ ə sɒŋ",
+    "phonetic1": "sɪŋ ə sɔːŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "唱歌"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us sing a song for her birthday!",
+        "cn": "我们为她的生日唱一首歌吧！"
+      }
+    ],
+    "unit": "Unit 6 · I Love My Family"
+  },
+  {
+    "id": "gz_jk_4a-123",
+    "word": "job",
+    "phonetic0": "dʒɒb",
+    "phonetic1": "dʒɑːb",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "工作；职业"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What is your father's job?",
+        "cn": "你爸爸的职业是什么？"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-124",
+    "word": "teacher",
+    "phonetic0": "ˈtiːtʃə",
+    "phonetic1": "ˈtiːtʃər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "老师"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My aunt is a primary school teacher.",
+        "cn": "我阿姨是一名小学老师。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-125",
+    "word": "worker",
+    "phonetic0": "ˈwɜːkə",
+    "phonetic1": "ˈwɜːrkər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "工人；工作者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My uncle is an IT worker.",
+        "cn": "我叔叔是一名 IT 工作者。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-126",
+    "word": "waiter",
+    "phonetic0": "ˈweɪtə",
+    "phonetic1": "ˈweɪtər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "服务员"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The waiter works in a busy restaurant.",
+        "cn": "这位服务员在一家繁忙的餐馆工作。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-127",
+    "word": "doctor",
+    "phonetic0": "ˈdɒktə",
+    "phonetic1": "ˈdɑːktər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "医生"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A doctor helps sick people get well.",
+        "cn": "医生帮助病人康复。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-128",
+    "word": "gardener",
+    "phonetic0": "ˈɡɑːdnə",
+    "phonetic1": "ˈɡɑːrdnər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "园丁"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The gardener takes care of the park flowers.",
+        "cn": "园丁照料公园里的花草。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-129",
+    "word": "cleaner",
+    "phonetic0": "ˈkliːnə",
+    "phonetic1": "ˈkliːnər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "清洁工"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Cleaners keep our streets neat and clean.",
+        "cn": "清洁工让我们的街道干净整洁。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-130",
+    "word": "parent",
+    "phonetic0": "ˈpeərənt",
+    "phonetic1": "ˈperənt",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "父（母）亲"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My parents go to work early.",
+        "cn": "我父母很早就去上班了。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-131",
+    "word": "partner",
+    "phonetic0": "ˈpɑːtnə",
+    "phonetic1": "ˈpɑːrtnər",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "同伴；搭档"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Talk with your partner about your plan.",
+        "cn": "和你的同伴聊聊你的计划。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-132",
+    "word": "movie",
+    "phonetic0": "ˈmuːvi",
+    "phonetic1": "ˈmuːvi",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "电影"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We watch a funny movie on Friday night.",
+        "cn": "我们星期五晚上看一场有趣的电影。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-133",
+    "word": "IT worker",
+    "phonetic0": "ˌaɪ ˈtiː ˈwɜːkə",
+    "phonetic1": "ˌaɪ ˈtiː ˈwɜːrkər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "信息技术工作者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My father is an IT worker.",
+        "cn": "我的爸爸是一名信息技术工作者。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-134",
+    "word": "taxi driver",
+    "phonetic0": "ˈtæksi ˈdraɪvə",
+    "phonetic1": "ˈtæksi ˈdraɪvər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "出租车司机"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Her uncle is a friendly taxi driver.",
+        "cn": "她的叔叔是一位友善的出租车司机。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-135",
+    "word": "go to work",
+    "phonetic0": "ɡəʊ tu wɜːk",
+    "phonetic1": "ɡoʊ tu wɜːrk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "去上班"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My parents go to work at eight in the morning.",
+        "cn": "我父母早上八点去上班。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-136",
+    "word": "go to school",
+    "phonetic0": "ɡəʊ tu skuːl",
+    "phonetic1": "ɡoʊ tu skuːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "去上学"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I go to school on foot every day.",
+        "cn": "我每天步行去上学。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-137",
+    "word": "come home",
+    "phonetic0": "kʌm həʊm",
+    "phonetic1": "kʌm hoʊm",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "回家"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My mum comes home at six in the evening.",
+        "cn": "我妈妈晚上六点回家。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-138",
+    "word": "in the morning",
+    "phonetic0": "ɪn ðə ˈmɔːnɪŋ",
+    "phonetic1": "ɪn ðə ˈmɔːrnɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "在早晨"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We read English aloud in the morning.",
+        "cn": "我们在早晨大声朗读英语。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-139",
+    "word": "in the afternoon",
+    "phonetic0": "ɪn ði ˌɑːftəˈnuːn",
+    "phonetic1": "ɪn ði ˌæftərˈnuːn",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "在下午"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I play sports with friends in the afternoon.",
+        "cn": "我下午和朋友们一起运动。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-140",
+    "word": "in the evening",
+    "phonetic0": "ɪn ði ˈiːvnɪŋ",
+    "phonetic1": "ɪn ði ˈiːvnɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "在晚上"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our family talks and laughs in the evening.",
+        "cn": "我们一家人在晚上聊天欢笑。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-141",
+    "word": "exercise together",
+    "phonetic0": "ˈeksəsaɪz təˈɡeðə",
+    "phonetic1": "ˈeksərsaɪz təˈɡeðər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "一起锻炼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My dad and I exercise together on Sunday.",
+        "cn": "我和爸爸周日一起锻炼身体。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-142",
+    "word": "play a game",
+    "phonetic0": "pleɪ ə ɡeɪm",
+    "phonetic1": "pleɪ ə ɡeɪm",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "玩游戏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us play a game after finishing homework.",
+        "cn": "写完作业后我们一起玩个游戏吧。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-143",
+    "word": "go for a walk",
+    "phonetic0": "ɡəʊ fɔː ə wɔːk",
+    "phonetic1": "ɡoʊ fɔːr ə wɔːk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "外出散步"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My grandparents go for a walk every evening.",
+        "cn": "我爷爷奶奶每天晚上都外出散步。"
+      }
+    ],
+    "unit": "Unit 7 · Family Time"
+  },
+  {
+    "id": "gz_jk_4a-144",
+    "word": "joy",
+    "phonetic0": "dʒɔɪ",
+    "phonetic1": "dʒɔɪ",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "欢乐；喜悦"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Festivals bring joy to every family.",
+        "cn": "节日给每个家庭带来欢乐。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-145",
+    "word": "air",
+    "phonetic0": "eə",
+    "phonetic1": "er",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "空气；气氛"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is joy in the air at New Year.",
+        "cn": "新年时空气中洋溢着欢乐。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-146",
+    "word": "favourite",
+    "phonetic0": "ˈfeɪvərɪt",
+    "phonetic1": "ˈfeɪvərɪt",
+    "trans": [
+      {
+        "pos": "adj. · 四年级上册（新教材）",
+        "cn": "最喜爱的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What is your favourite Chinese festival?",
+        "cn": "你最喜欢的中国节日是什么？"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-147",
+    "word": "festival",
+    "phonetic0": "ˈfestɪvl",
+    "phonetic1": "ˈfestɪvl",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "节日"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We celebrate many traditional festivals.",
+        "cn": "我们庆祝许多传统节日。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-148",
+    "word": "people",
+    "phonetic0": "ˈpiːpl",
+    "phonetic1": "ˈpiːpl",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "人们"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "People visit friends during the holiday.",
+        "cn": "人们在假期拜访朋友。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-149",
+    "word": "fireworks",
+    "phonetic0": "ˈfaɪəwɜːks",
+    "phonetic1": "ˈfaɪərwɜːrks",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "烟花；焰火"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We watch bright fireworks at night.",
+        "cn": "我们晚上看绚丽的烟花。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-150",
+    "word": "mooncake",
+    "phonetic0": "ˈmuːnkeɪk",
+    "phonetic1": "ˈmuːnkeɪk",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "月饼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Families share mooncakes under the moon.",
+        "cn": "家人们在月光下分享月饼。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-151",
+    "word": "wish",
+    "phonetic0": "wɪʃ",
+    "phonetic1": "wɪʃ",
+    "trans": [
+      {
+        "pos": "n./v. · 四年级上册（新教材）",
+        "cn": "祝愿；许愿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Best wishes for the New Year!",
+        "cn": "献上新年的美好祝福！"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-152",
+    "word": "watch fireworks",
+    "phonetic0": "wɒtʃ ˈfaɪəwɜːks",
+    "phonetic1": "wɑːtʃ ˈfaɪərwɜːrks",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "看烟花"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We watch fireworks together on New Year Eve.",
+        "cn": "我们在除夕夜一起看烟花。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-153",
+    "word": "eat mooncakes",
+    "phonetic0": "iːt ˈmuːnkeɪks",
+    "phonetic1": "iːt ˈmuːnkeɪks",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "吃月饼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "People eat mooncakes at the Mid-Autumn Festival.",
+        "cn": "人们在中秋节吃月饼。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-154",
+    "word": "visit family and friends",
+    "phonetic0": "ˈvɪzɪt ˈfæməli ənd frendz",
+    "phonetic1": "ˈvɪzɪt ˈfæməli ənd frendz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "拜访家人和朋友"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "During the Spring Festival, we visit family and friends.",
+        "cn": "春节期间，我们拜访家人和朋友。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-155",
+    "word": "give out gifts",
+    "phonetic0": "ɡɪv aʊt ɡɪfts",
+    "phonetic1": "ɡɪv aʊt ɡɪfts",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "分发礼物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Grandparents give out gifts to the children.",
+        "cn": "爷爷奶奶给孩子们分发礼物。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-156",
+    "word": "make rice dumplings",
+    "phonetic0": "meɪk raɪs ˈdʌmplɪŋz",
+    "phonetic1": "meɪk raɪs ˈdʌmplɪŋz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "包粽子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My family likes to make rice dumplings together.",
+        "cn": "我们一家人喜欢一起包粽子。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-157",
+    "word": "have a big meal",
+    "phonetic0": "hæv ə bɪɡ miːl",
+    "phonetic1": "hæv ə bɪɡ miːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "吃大餐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have a big meal on the Spring Festival Eve.",
+        "cn": "我们在除夕夜吃一顿丰盛的大餐。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-158",
+    "word": "best wishes",
+    "phonetic0": "best ˈwɪʃɪz",
+    "phonetic1": "best ˈwɪʃɪz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "最好的祝愿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Send my best wishes to your whole family!",
+        "cn": "请向你全家转达我最美好的祝愿！"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-159",
+    "word": "Dragon Boat Festival",
+    "phonetic0": "ˈdræɡən bəʊt ˈfestɪvl",
+    "phonetic1": "ˈdræɡən boʊt ˈfestɪvl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "端午节"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We watch boat races at the Dragon Boat Festival.",
+        "cn": "我们在端午节看龙舟赛。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-160",
+    "word": "Mid-Autumn Festival",
+    "phonetic0": "mɪd ˈɔːtəm ˈfestɪvl",
+    "phonetic1": "mɪd ˈɔːtəm ˈfestɪvl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "中秋节"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The moon is bright at the Mid-Autumn Festival.",
+        "cn": "中秋节的月亮又圆又亮。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-161",
+    "word": "New Year",
+    "phonetic0": "njuː jɪə",
+    "phonetic1": "nuː jɪr",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "新年"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Happy New Year to everyone!",
+        "cn": "祝大家新年快乐！"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-162",
+    "word": "Spring Festival",
+    "phonetic0": "sprɪŋ ˈfestɪvl",
+    "phonetic1": "sprɪŋ ˈfestɪvl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "春节"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The Spring Festival is my favourite festival.",
+        "cn": "春节是我最喜欢的节日。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-163",
+    "word": "Lantern Festival",
+    "phonetic0": "ˈlæntən ˈfestɪvl",
+    "phonetic1": "ˈlæntərn ˈfestɪvl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "元宵节"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We see colourful lanterns at the Lantern Festival.",
+        "cn": "我们在元宵节看五彩缤纷的花灯。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "id": "gz_jk_4a-164",
+    "word": "Water Festival",
+    "phonetic0": "ˈwɔːtə ˈfestɪvl",
+    "phonetic1": "ˈwɔːtər ˈfestɪvl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "泼水节"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "People splash water for good luck at the Water Festival.",
+        "cn": "人们在泼水节泼水祈求好运。"
+      }
+    ],
+    "unit": "Unit 8 · Joy in the Air"
+  },
+  {
+    "word": "party",
+    "phonetic0": "ˈpɑːti",
+    "phonetic1": "ˈpɑːrti",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "聚会；晚会"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have a Happy New Year party at school.",
+        "cn": "我们在学校举办新年快乐聚会。"
+      }
+    ],
+    "unit": "Review · Happy New Year!",
+    "id": "gz_jk_4a-165"
+  },
+  {
+    "word": "most",
+    "phonetic0": "məʊst",
+    "phonetic1": "moʊst",
+    "trans": [
+      {
+        "pos": "det./adv. · 四年级上册（新教材）",
+        "cn": "大多数；最"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Most children love watching fireworks.",
+        "cn": "大多数孩子都喜欢看烟花。"
+      }
+    ],
+    "unit": "Review · Happy New Year!",
+    "id": "gz_jk_4a-166"
+  },
+  {
+    "word": "elephant",
+    "phonetic0": "ˈelɪfənt",
+    "phonetic1": "ˈelɪfənt",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "大象"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Look at that cute baby elephant!",
+        "cn": "看那只可爱的大象宝宝！"
+      }
+    ],
+    "unit": "Review · Happy New Year!",
+    "id": "gz_jk_4a-167"
+  },
+  {
+    "word": "Africa",
+    "phonetic0": "ˈæfrɪkə",
+    "phonetic1": "ˈæfrɪkə",
+    "trans": [
+      {
+        "pos": "n. · 四年级上册（新教材）",
+        "cn": "非洲"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Many wild elephants live in Africa.",
+        "cn": "许多野生大象生活在非洲。"
+      }
+    ],
+    "unit": "Review · Happy New Year!",
+    "id": "gz_jk_4a-168"
+  },
+  {
+    "id": "gz_jk_4a-169",
+    "word": "a baby elephant",
+    "phonetic0": "ə ˈbeɪbi ˈelɪfənt",
+    "phonetic1": "ə ˈbeɪbi ˈelɪfənt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "一个大象宝宝"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We saw a baby elephant at the zoo.",
+        "cn": "我们在动物园看到一个大象宝宝。"
+      }
+    ],
+    "unit": "Review · Happy New Year!"
+  },
+  {
+    "id": "gz_jk_4a-170",
+    "word": "take photos of animals",
+    "phonetic0": "teɪk ˈfəʊtəʊz ɒv ˈænɪmlz",
+    "phonetic1": "teɪk ˈfoʊtoʊz ʌv ˈænɪmlz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "给动物摄影"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I like to take photos of animals.",
+        "cn": "我喜欢给动物拍照。"
+      }
+    ],
+    "unit": "Review · Happy New Year!"
+  },
+  {
+    "id": "gz_jk_4a-171",
+    "word": "a big playground",
+    "phonetic0": "ə bɪɡ ˈpleɪɡraʊnd",
+    "phonetic1": "ə bɪɡ ˈpleɪɡraʊnd",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "一个大操场"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Children love playing on a big playground.",
+        "cn": "孩子们喜欢在大操场上玩耍。"
+      }
+    ],
+    "unit": "Review · Happy New Year!"
+  },
+  {
+    "id": "gz_jk_4a-172",
+    "word": "add seasoning",
+    "phonetic0": "æd ˈsiːzənɪŋ",
+    "phonetic1": "æd ˈsiːzənɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级上册（新教材）",
+        "cn": "添加调料"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Then add seasoning and stir well.",
+        "cn": "然后添加调料并搅拌均匀。"
+      }
+    ],
+    "unit": "Review · Happy New Year!"
+  }
+]

@@ -1,0 +1,2244 @@
+[
+  {
+    "id": "gz_jk_3b-1",
+    "word": "dress",
+    "phonetic0": "dres",
+    "phonetic1": "dres",
+    "trans": [
+      {
+        "pos": "v./n. · 三年级下册（新教材）",
+        "cn": "穿衣；连衣裙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I get dressed quickly in the morning.",
+        "cn": "我早上很快穿好衣服。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-2",
+    "word": "brush",
+    "phonetic0": "brʌʃ",
+    "phonetic1": "brʌʃ",
+    "trans": [
+      {
+        "pos": "v./n. · 三年级下册（新教材）",
+        "cn": "刷；刷子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Brush your teeth after meals.",
+        "cn": "饭后刷牙。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-3",
+    "word": "tooth",
+    "phonetic0": "tuːθ",
+    "phonetic1": "tuːθ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "牙齿（复数 teeth）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep every tooth clean and healthy.",
+        "cn": "让每颗牙齿都干净健康。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-4",
+    "word": "wash",
+    "phonetic0": "wɒʃ",
+    "phonetic1": "wɑːʃ",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "洗"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wash your face with warm water.",
+        "cn": "用温水洗脸。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-5",
+    "word": "breakfast",
+    "phonetic0": "ˈbrekfəst",
+    "phonetic1": "ˈbrekfəst",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "早餐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I have milk and eggs for breakfast.",
+        "cn": "我早餐喝牛奶吃鸡蛋。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-6",
+    "word": "after",
+    "phonetic0": "ˈɑːftə",
+    "phonetic1": "ˈæftər",
+    "trans": [
+      {
+        "pos": "prep. · 三年级下册（新教材）",
+        "cn": "在……之后"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "After breakfast, I go to school.",
+        "cn": "早餐之后我去上学。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-7",
+    "word": "forget",
+    "phonetic0": "fəˈɡet",
+    "phonetic1": "fərˈɡet",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "忘记"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not forget your water bottle.",
+        "cn": "别忘了带你的水壶。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-8",
+    "word": "table",
+    "phonetic0": "ˈteɪbl",
+    "phonetic1": "ˈteɪbl",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "桌子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Breakfast is ready on the table.",
+        "cn": "早餐已经摆在桌上了。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-9",
+    "word": "late",
+    "phonetic0": "leɪt",
+    "phonetic1": "leɪt",
+    "trans": [
+      {
+        "pos": "adj./adv. · 三年级下册（新教材）",
+        "cn": "迟到的；晚的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Get up now or you will be late.",
+        "cn": "快起床，不然你要迟到了。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-10",
+    "word": "quick",
+    "phonetic0": "kwɪk",
+    "phonetic1": "kwɪk",
+    "trans": [
+      {
+        "pos": "adj. · 三年级下册（新教材）",
+        "cn": "快的；迅速的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be quick! The school bus is coming.",
+        "cn": "快点！校车来了。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-11",
+    "word": "go",
+    "phonetic0": "ɡəʊ",
+    "phonetic1": "ɡoʊ",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "去；走"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is time to go to school.",
+        "cn": "该去上学了。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-12",
+    "word": "Saturday",
+    "phonetic0": "ˈsætədeɪ",
+    "phonetic1": "ˈsætərdeɪ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "星期六"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Today is Saturday. No school!",
+        "cn": "今天是星期六，不用上学！"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-13",
+    "word": "today",
+    "phonetic0": "təˈdeɪ",
+    "phonetic1": "təˈdeɪ",
+    "trans": [
+      {
+        "pos": "n./adv. · 三年级下册（新教材）",
+        "cn": "今天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What day is it today?",
+        "cn": "今天是星期几？"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-14",
+    "word": "get up",
+    "phonetic0": "ɡet ʌp",
+    "phonetic1": "ɡet ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "起床"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I get up at seven every morning.",
+        "cn": "我每天早上七点起床。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-15",
+    "word": "wash my face",
+    "phonetic0": "wɒʃ maɪ feɪs",
+    "phonetic1": "wɑːʃ maɪ feɪs",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "洗脸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "First, I wash my face.",
+        "cn": "首先，我洗脸。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-16",
+    "word": "brush my teeth",
+    "phonetic0": "brʌʃ maɪ tiːθ",
+    "phonetic1": "brʌʃ maɪ tiːθ",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "刷牙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Then I brush my teeth carefully.",
+        "cn": "然后我认真刷牙。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-17",
+    "word": "get dressed",
+    "phonetic0": "ɡet drest",
+    "phonetic1": "ɡet drest",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "穿好衣服"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can get dressed all by myself.",
+        "cn": "我可以自己穿好衣服。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-18",
+    "word": "have breakfast",
+    "phonetic0": "hæv ˈbrekfəst",
+    "phonetic1": "hæv ˈbrekfəst",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "吃早餐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have breakfast at seven twenty.",
+        "cn": "我们七点二十吃早餐。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-19",
+    "word": "comb my hair",
+    "phonetic0": "kəʊm maɪ heə",
+    "phonetic1": "koʊm maɪ her",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "梳头"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She combs her hair before school.",
+        "cn": "她上学前梳头发。"
+      }
+    ],
+    "unit": "Unit 1 · Get Up"
+  },
+  {
+    "id": "gz_jk_3b-20",
+    "word": "ten",
+    "phonetic0": "ten",
+    "phonetic1": "ten",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "十"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is ten o'clock in the morning.",
+        "cn": "现在是上午十点钟。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-21",
+    "word": "o'clock",
+    "phonetic0": "əˈklɒk",
+    "phonetic1": "əˈklɑːk",
+    "trans": [
+      {
+        "pos": "adv. · 三年级下册（新教材）",
+        "cn": "……点钟"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Classes start at eight o'clock.",
+        "cn": "八点整开始上课。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-22",
+    "word": "half",
+    "phonetic0": "hɑːf",
+    "phonetic1": "hæf",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "一半"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is half past seven.",
+        "cn": "现在是七点半。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-23",
+    "word": "past",
+    "phonetic0": "pɑːst",
+    "phonetic1": "pæst",
+    "trans": [
+      {
+        "pos": "prep. · 三年级下册（新教材）",
+        "cn": "过了（时间）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is half past four now.",
+        "cn": "现在四点半了。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-24",
+    "word": "thirty",
+    "phonetic0": "ˈθɜːti",
+    "phonetic1": "ˈθɜːrti",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "三十"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We go home at four thirty.",
+        "cn": "我们四点三十分回家。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-25",
+    "word": "home",
+    "phonetic0": "həʊm",
+    "phonetic1": "hoʊm",
+    "trans": [
+      {
+        "pos": "n./adv. · 三年级下册（新教材）",
+        "cn": "家；回家"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I get home at five o'clock.",
+        "cn": "我五点钟到家。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-26",
+    "word": "school",
+    "phonetic0": "skuːl",
+    "phonetic1": "skuːl",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "学校"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I love my school and friends.",
+        "cn": "我爱我的学校和朋友们。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-27",
+    "word": "bed",
+    "phonetic0": "bed",
+    "phonetic1": "bed",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "床"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is nine thirty. Go to bed!",
+        "cn": "九点半了，去睡觉吧！"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-28",
+    "word": "time",
+    "phonetic0": "taɪm",
+    "phonetic1": "taɪm",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "时间"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What time is it now?",
+        "cn": "现在几点了？"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-29",
+    "word": "activity",
+    "phonetic0": "ækˈtɪvəti",
+    "phonetic1": "ækˈtɪvəti",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "活动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Reading is my favourite activity.",
+        "cn": "阅读是我最喜欢的活动。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-30",
+    "word": "next",
+    "phonetic0": "nekst",
+    "phonetic1": "nekst",
+    "trans": [
+      {
+        "pos": "adv./adj. · 三年级下册（新教材）",
+        "cn": "紧接着；下一个"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What do we do next?",
+        "cn": "我们接下来做什么？"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-31",
+    "word": "hurry",
+    "phonetic0": "ˈhʌri",
+    "phonetic1": "ˈhɜːri",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "赶快"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hurry up! We are late.",
+        "cn": "快点！我们迟到了。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-32",
+    "word": "dream",
+    "phonetic0": "driːm",
+    "phonetic1": "driːm",
+    "trans": [
+      {
+        "pos": "n./v. · 三年级下册（新教材）",
+        "cn": "梦；做梦"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Oh, it was just a funny dream!",
+        "cn": "哦，那只是一场有趣的梦！"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-33",
+    "word": "eleven",
+    "phonetic0": "ɪˈlevn",
+    "phonetic1": "ɪˈlevn",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "十一"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have art class at eleven.",
+        "cn": "我们十一点上美术课。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-34",
+    "word": "twelve",
+    "phonetic0": "twelv",
+    "phonetic1": "twelv",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "十二"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Lunch time is at twelve o'clock.",
+        "cn": "十二点是午餐时间。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-35",
+    "word": "half past",
+    "phonetic0": "hɑːf pɑːst",
+    "phonetic1": "hæf pæst",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "……点半"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I go to sleep at half past nine.",
+        "cn": "我九点半睡觉。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-36",
+    "word": "hurry up",
+    "phonetic0": "ˈhʌri ʌp",
+    "phonetic1": "ˈhɜːri ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "快点；赶快"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hurry up, or we will miss the bus.",
+        "cn": "快点，不然我们要错过公交车了。"
+      }
+    ],
+    "unit": "Unit 2 · What a Day!"
+  },
+  {
+    "id": "gz_jk_3b-37",
+    "word": "plan",
+    "phonetic0": "plæn",
+    "phonetic1": "plæn",
+    "trans": [
+      {
+        "pos": "v./n. · 三年级下册（新教材）",
+        "cn": "计划"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us plan my day carefully.",
+        "cn": "让我们认真规划我的一天。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-38",
+    "word": "twenty",
+    "phonetic0": "ˈtwenti",
+    "phonetic1": "ˈtwenti",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "二十"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I read for twenty minutes every night.",
+        "cn": "我每晚阅读二十分钟。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-39",
+    "word": "forty",
+    "phonetic0": "ˈfɔːti",
+    "phonetic1": "ˈfɔːrti",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "四十"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Each lesson is forty minutes long.",
+        "cn": "每节课四十分钟。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-40",
+    "word": "fifty",
+    "phonetic0": "ˈfɪfti",
+    "phonetic1": "ˈfɪfti",
+    "trans": [
+      {
+        "pos": "num. · 三年级下册（新教材）",
+        "cn": "五十"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is seven fifty now.",
+        "cn": "现在是七点五十。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-41",
+    "word": "dinner",
+    "phonetic0": "ˈdɪnə",
+    "phonetic1": "ˈdɪnər",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "晚饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have dinner together at six.",
+        "cn": "我们六点一起吃晚饭。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-42",
+    "word": "book",
+    "phonetic0": "bʊk",
+    "phonetic1": "bʊk",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "书"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I read a storybook before bed.",
+        "cn": "我睡前读一本故事书。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-43",
+    "word": "sport",
+    "phonetic0": "spɔːt",
+    "phonetic1": "spɔːrt",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "运动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Doing sport keeps us strong.",
+        "cn": "做运动让我们保持强壮。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-44",
+    "word": "club",
+    "phonetic0": "klʌb",
+    "phonetic1": "klʌb",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "社团；俱乐部"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I go to the music club after school.",
+        "cn": "我放学后去音乐社团。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-45",
+    "word": "maybe",
+    "phonetic0": "ˈmeɪbi",
+    "phonetic1": "ˈmeɪbi",
+    "trans": [
+      {
+        "pos": "adv. · 三年级下册（新教材）",
+        "cn": "也许；可能"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Maybe we can play after homework.",
+        "cn": "也许做完作业后我们可以玩。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-46",
+    "word": "think",
+    "phonetic0": "θɪŋk",
+    "phonetic1": "θɪŋk",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "想；认为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Think about how to use your time.",
+        "cn": "想一想如何利用你的时间。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-47",
+    "word": "pack",
+    "phonetic0": "pæk",
+    "phonetic1": "pæk",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "收拾；打包"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pack your schoolbag before bed.",
+        "cn": "睡前收拾好你的书包。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-48",
+    "word": "schoolbag",
+    "phonetic0": "ˈskuːlbæɡ",
+    "phonetic1": "ˈskuːlbæɡ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "书包"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My books are in my schoolbag.",
+        "cn": "我的书都在书包里。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-49",
+    "word": "hour",
+    "phonetic0": "ˈaʊə",
+    "phonetic1": "ˈaʊər",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "小时"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I do sport for one hour a day.",
+        "cn": "我每天运动一小时。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-50",
+    "word": "sleep",
+    "phonetic0": "sliːp",
+    "phonetic1": "sliːp",
+    "trans": [
+      {
+        "pos": "v./n. · 三年级下册（新教材）",
+        "cn": "睡觉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Children need enough sleep every night.",
+        "cn": "孩子们每晚需要充足的睡眠。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-51",
+    "word": "Sunday",
+    "phonetic0": "ˈsʌndeɪ",
+    "phonetic1": "ˈsʌndeɪ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "星期日"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We visit my grandparents on Sunday.",
+        "cn": "我们星期日去看望祖父母。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-52",
+    "word": "child",
+    "phonetic0": "tʃaɪld",
+    "phonetic1": "tʃaɪld",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "孩子（复数 children）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Every child likes playing games.",
+        "cn": "每个孩子都喜欢玩游戏。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-53",
+    "word": "pack my schoolbag",
+    "phonetic0": "pæk maɪ ˈskuːlbæɡ",
+    "phonetic1": "pæk maɪ ˈskuːlbæɡ",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "收拾书包"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I pack my schoolbag at eight thirty.",
+        "cn": "我八点半收拾书包。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-54",
+    "word": "every day",
+    "phonetic0": "ˈevri deɪ",
+    "phonetic1": "ˈevri deɪ",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "每天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I practise English every day.",
+        "cn": "我每天练习英语。"
+      }
+    ],
+    "unit": "Unit 3 · Plan My Day"
+  },
+  {
+    "id": "gz_jk_3b-55",
+    "word": "join",
+    "phonetic0": "dʒɔɪn",
+    "phonetic1": "dʒɔɪn",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "加入"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Come and join us for the game!",
+        "cn": "快来加入我们的游戏吧！"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-56",
+    "word": "sure",
+    "phonetic0": "ʃʊə",
+    "phonetic1": "ʃʊr",
+    "trans": [
+      {
+        "pos": "adv./adj. · 三年级下册（新教材）",
+        "cn": "当然；确信的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sure! I would love to come.",
+        "cn": "当然！我很乐意来。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-57",
+    "word": "love",
+    "phonetic0": "lʌv",
+    "phonetic1": "lʌv",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "喜爱；愿意"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I love playing with my friends.",
+        "cn": "我喜欢和朋友们一起玩。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-58",
+    "word": "football",
+    "phonetic0": "ˈfʊtbɔːl",
+    "phonetic1": "ˈfʊtbɔːl",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "足球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "They play football on the playground.",
+        "cn": "他们在操场上踢足球。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-59",
+    "word": "thing",
+    "phonetic0": "θɪŋ",
+    "phonetic1": "θɪŋ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "东西；事情"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Reading together is a fun thing.",
+        "cn": "一起读书是一件有趣的事。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-60",
+    "word": "fun",
+    "phonetic0": "fʌn",
+    "phonetic1": "fʌn",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级下册（新教材）",
+        "cn": "乐趣；有趣的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Have fun at the sports club!",
+        "cn": "在运动社团玩得开心！"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-61",
+    "word": "ask",
+    "phonetic0": "ɑːsk",
+    "phonetic1": "æsk",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "邀请；询问"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us ask her to join us.",
+        "cn": "我们邀请她加入我们吧。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-62",
+    "word": "idea",
+    "phonetic0": "aɪˈdɪə",
+    "phonetic1": "aɪˈdiːə",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "主意；想法"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "That is a great idea!",
+        "cn": "那真是个好主意！"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-63",
+    "word": "eat",
+    "phonetic0": "iːt",
+    "phonetic1": "iːt",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "吃"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us eat lunch together.",
+        "cn": "我们一起吃午饭吧。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-64",
+    "word": "together",
+    "phonetic0": "təˈɡeðə",
+    "phonetic1": "təˈɡeðər",
+    "trans": [
+      {
+        "pos": "adv. · 三年级下册（新教材）",
+        "cn": "一起"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We sing and dance together.",
+        "cn": "我们一起唱歌跳舞。"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-65",
+    "word": "play football",
+    "phonetic0": "pleɪ ˈfʊtbɔːl",
+    "phonetic1": "pleɪ ˈfʊtbɔːl",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "踢足球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Would you like to play football?",
+        "cn": "你想一起踢足球吗？"
+      }
+    ],
+    "unit": "Unit 4 · Come and Join Us!"
+  },
+  {
+    "id": "gz_jk_3b-66",
+    "word": "run",
+    "phonetic0": "rʌn",
+    "phonetic1": "rʌn",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "跑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not run in the classroom.",
+        "cn": "不要在教室里跑。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-67",
+    "word": "best",
+    "phonetic0": "best",
+    "phonetic1": "best",
+    "trans": [
+      {
+        "pos": "adj./adv. · 三年级下册（新教材）",
+        "cn": "最好的（地）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us make the best classroom rules.",
+        "cn": "让我们制定最好的班级公约。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-68",
+    "word": "rule",
+    "phonetic0": "ruːl",
+    "phonetic1": "ruːl",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "规则"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Everyone should follow the class rules.",
+        "cn": "每个人都应该遵守班规。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-69",
+    "word": "turn",
+    "phonetic0": "tɜːn",
+    "phonetic1": "tɜːrn",
+    "trans": [
+      {
+        "pos": "n./v. · 三年级下册（新教材）",
+        "cn": "轮到的机会；转动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wait for your turn to speak.",
+        "cn": "等着轮到你发言。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-70",
+    "word": "speak",
+    "phonetic0": "spiːk",
+    "phonetic1": "spiːk",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "说话；讲"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Speak clearly in class.",
+        "cn": "在课堂上清楚地发言。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-71",
+    "word": "give",
+    "phonetic0": "ɡɪv",
+    "phonetic1": "ɡɪv",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "给"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Give a hand to your classmates.",
+        "cn": "向你的同学伸出援手。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-72",
+    "word": "away",
+    "phonetic0": "əˈweɪ",
+    "phonetic1": "əˈweɪ",
+    "trans": [
+      {
+        "pos": "adv. · 三年级下册（新教材）",
+        "cn": "离开；放好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Put your books away after reading.",
+        "cn": "看完书把书收好。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-73",
+    "word": "must",
+    "phonetic0": "mʌst",
+    "phonetic1": "mʌst",
+    "trans": [
+      {
+        "pos": "modal v. · 三年级下册（新教材）",
+        "cn": "必须"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We must keep our classroom clean.",
+        "cn": "我们必须保持教室整洁。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-74",
+    "word": "need",
+    "phonetic0": "niːd",
+    "phonetic1": "niːd",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "需要"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We need to listen to each other.",
+        "cn": "我们需要互相倾听。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-75",
+    "word": "talk",
+    "phonetic0": "tɔːk",
+    "phonetic1": "tɔːk",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "说话；谈论"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Talk quietly when others are studying.",
+        "cn": "别人在学习时要轻声说话。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-76",
+    "word": "put away",
+    "phonetic0": "pʊt əˈweɪ",
+    "phonetic1": "pʊt əˈweɪ",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "收好；放回原处"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please put away your toys.",
+        "cn": "请把你的玩具收好。"
+      }
+    ],
+    "unit": "Unit 5 · Our Classroom, Our Call"
+  },
+  {
+    "id": "gz_jk_3b-77",
+    "word": "stand",
+    "phonetic0": "stænd",
+    "phonetic1": "stænd",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "站立"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please stand in a straight line.",
+        "cn": "请排成整齐的队伍站好。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-78",
+    "word": "line",
+    "phonetic0": "laɪn",
+    "phonetic1": "laɪn",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "排；行"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep the line neat.",
+        "cn": "保持队伍整齐。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-79",
+    "word": "lead",
+    "phonetic0": "liːd",
+    "phonetic1": "liːd",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "带领"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I lead the way to the playground.",
+        "cn": "我带路去操场。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-80",
+    "word": "way",
+    "phonetic0": "weɪ",
+    "phonetic1": "weɪ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "路线；方法"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Follow me, this way please.",
+        "cn": "跟我来，请走这边。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-81",
+    "word": "carry",
+    "phonetic0": "ˈkæri",
+    "phonetic1": "ˈkæri",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "搬运；提"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me help you carry the books.",
+        "cn": "让我帮你搬书吧。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-82",
+    "word": "food",
+    "phonetic0": "fuːd",
+    "phonetic1": "fuːd",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "食物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not waste food at lunch.",
+        "cn": "午餐时不要浪费食物。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-83",
+    "word": "paper",
+    "phonetic0": "ˈpeɪpə",
+    "phonetic1": "ˈpeɪpər",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "纸；试卷"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I help hand out the test papers.",
+        "cn": "我帮忙分发试卷。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-84",
+    "word": "lunch",
+    "phonetic0": "lʌntʃ",
+    "phonetic1": "lʌntʃ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "午餐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have lunch at school.",
+        "cn": "我们在学校吃午饭。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-85",
+    "word": "light",
+    "phonetic0": "laɪt",
+    "phonetic1": "laɪt",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级下册（新教材）",
+        "cn": "灯；轻的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn off the lights before leaving.",
+        "cn": "离开前关灯。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-86",
+    "word": "blackboard",
+    "phonetic0": "ˈblækbɔːd",
+    "phonetic1": "ˈblækbɔːrd",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "黑板"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She cleans the blackboard after class.",
+        "cn": "她下课后擦黑板。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-87",
+    "word": "door",
+    "phonetic0": "dɔː",
+    "phonetic1": "dɔːr",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "门"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please close the door gently.",
+        "cn": "请轻轻关门。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-88",
+    "word": "plant",
+    "phonetic0": "plɑːnt",
+    "phonetic1": "plænt",
+    "trans": [
+      {
+        "pos": "n./v. · 三年级下册（新教材）",
+        "cn": "植物；种植"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I water the classroom plants on Monday.",
+        "cn": "我星期一给教室里的植物浇水。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-89",
+    "word": "Monday",
+    "phonetic0": "ˈmʌndeɪ",
+    "phonetic1": "ˈmʌndeɪ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "星期一"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I am on duty this Monday.",
+        "cn": "我这周一值日。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-90",
+    "word": "April",
+    "phonetic0": "ˈeɪprəl",
+    "phonetic1": "ˈeɪprəl",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "四月"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Spring flowers bloom in April.",
+        "cn": "春花在四月绽放。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-91",
+    "word": "should",
+    "phonetic0": "ʃʊd",
+    "phonetic1": "ʃʊd",
+    "trans": [
+      {
+        "pos": "modal v. · 三年级下册（新教材）",
+        "cn": "应该"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We should help our class every day.",
+        "cn": "我们应该每天为班级出一份力。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-92",
+    "word": "on duty",
+    "phonetic0": "ɒn ˈdjuːti",
+    "phonetic1": "ɑːn ˈduːti",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "值日"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Who is on duty today?",
+        "cn": "今天谁值日？"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-93",
+    "word": "stand in line",
+    "phonetic0": "stænd ɪn laɪn",
+    "phonetic1": "stænd ɪn laɪn",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "排队站好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Students stand in line for lunch.",
+        "cn": "同学们排队吃午饭。"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-94",
+    "word": "hand out",
+    "phonetic0": "hænd aʊt",
+    "phonetic1": "hænd aʊt",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "分发"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Can you hand out these notebooks?",
+        "cn": "你能帮忙发一下这些笔记本吗？"
+      }
+    ],
+    "unit": "Unit 6 · I'm on Duty"
+  },
+  {
+    "id": "gz_jk_3b-95",
+    "word": "hold",
+    "phonetic0": "həʊld",
+    "phonetic1": "hoʊld",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "拿着；保持"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hold the door for the person behind you.",
+        "cn": "帮后面的人扶一下门。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-96",
+    "word": "excuse",
+    "phonetic0": "ɪkˈskjuːz",
+    "phonetic1": "ɪkˈskjuːz",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "原谅"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Excuse me, may I pass?",
+        "cn": "打扰一下，我可以过去吗？"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-97",
+    "word": "voice",
+    "phonetic0": "vɔɪs",
+    "phonetic1": "vɔɪs",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "声音"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please keep your voice down in the library.",
+        "cn": "请在图书馆放低声音。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-98",
+    "word": "down",
+    "phonetic0": "daʊn",
+    "phonetic1": "daʊn",
+    "trans": [
+      {
+        "pos": "adv. · 三年级下册（新教材）",
+        "cn": "向下；减弱"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sit down and open your book.",
+        "cn": "坐下，打开你的书。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-99",
+    "word": "water",
+    "phonetic0": "ˈwɔːtə",
+    "phonetic1": "ˈwɔːtər",
+    "trans": [
+      {
+        "pos": "n./v. · 三年级下册（新教材）",
+        "cn": "水；浇水"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Remember to drink enough water.",
+        "cn": "记得多喝水。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-100",
+    "word": "polite",
+    "phonetic0": "pəˈlaɪt",
+    "phonetic1": "pəˈlaɪt",
+    "trans": [
+      {
+        "pos": "adj. · 三年级下册（新教材）",
+        "cn": "有礼貌的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is polite to say thank you.",
+        "cn": "说谢谢是有礼貌的表现。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-101",
+    "word": "toilet",
+    "phonetic0": "ˈtɔɪlət",
+    "phonetic1": "ˈtɔɪlət",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "洗手间；厕所"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep the school toilet clean.",
+        "cn": "保持学校洗手间干净。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-102",
+    "word": "knock",
+    "phonetic0": "nɒk",
+    "phonetic1": "nɑːk",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "敲（门）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Knock on the door before coming in.",
+        "cn": "进来之前先敲门。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-103",
+    "word": "sorry",
+    "phonetic0": "ˈsɒri",
+    "phonetic1": "ˈsɑːri",
+    "trans": [
+      {
+        "pos": "adj. · 三年级下册（新教材）",
+        "cn": "对不起的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I am sorry I am late.",
+        "cn": "对不起，我迟到了。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-104",
+    "word": "excuse me",
+    "phonetic0": "ɪkˈskjuːz miː",
+    "phonetic1": "ɪkˈskjuːz miː",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "打扰一下；劳驾"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Excuse me, where is the music room?",
+        "cn": "请问音乐室在哪里？"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-105",
+    "word": "keep your voice down",
+    "phonetic0": "kiːp jɔː vɔɪs daʊn",
+    "phonetic1": "kiːp jʊr vɔɪs daʊn",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "压低声音"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep your voice down in the hallway.",
+        "cn": "在走廊里请小声说话。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-106",
+    "word": "turn off",
+    "phonetic0": "tɜːn ɒf",
+    "phonetic1": "tɜːrn ɔːf",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "关闭（电源、水龙头等）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn off the tap after washing hands.",
+        "cn": "洗完手请关掉水龙头。"
+      }
+    ],
+    "unit": "Unit 7 · School Rules"
+  },
+  {
+    "id": "gz_jk_3b-107",
+    "word": "window",
+    "phonetic0": "ˈwɪndəʊ",
+    "phonetic1": "ˈwɪndoʊ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "窗户"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Could you close the window, please?",
+        "cn": "请问你能关一下窗户吗？"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-108",
+    "word": "fan",
+    "phonetic0": "fæn",
+    "phonetic1": "fæn",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "风扇"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn off the fan when it is cool.",
+        "cn": "凉快时请关掉风扇。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-109",
+    "word": "close",
+    "phonetic0": "kləʊz",
+    "phonetic1": "kloʊz",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "关闭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Close your book and listen to me.",
+        "cn": "合上书听我讲。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-110",
+    "word": "piano",
+    "phonetic0": "piˈænəʊ",
+    "phonetic1": "piˈænoʊ",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "钢琴"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please use the school piano with care.",
+        "cn": "请爱护使用学校的钢琴。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-111",
+    "word": "desk",
+    "phonetic0": "desk",
+    "phonetic1": "desk",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "书桌"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep your desk tidy every day.",
+        "cn": "每天保持书桌整洁。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-112",
+    "word": "computer",
+    "phonetic0": "kəmˈpjuːtə",
+    "phonetic1": "kəmˈpjuːtər",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "电脑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We learn typing on the computer.",
+        "cn": "我们在电脑上练习打字。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-113",
+    "word": "use",
+    "phonetic0": "juːz",
+    "phonetic1": "juːz",
+    "trans": [
+      {
+        "pos": "v. · 三年级下册（新教材）",
+        "cn": "使用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "May I use your ruler, please?",
+        "cn": "请问我可以用一下你的尺子吗？"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-114",
+    "word": "care",
+    "phonetic0": "keə",
+    "phonetic1": "ker",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "小心；爱护"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Handle the library books with care.",
+        "cn": "请爱护图书馆的书。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-115",
+    "word": "chair",
+    "phonetic0": "tʃeə",
+    "phonetic1": "tʃer",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "椅子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Push your chair in before leaving.",
+        "cn": "离开前把椅子推回桌下。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-116",
+    "word": "classroom",
+    "phonetic0": "ˈklɑːsruːm",
+    "phonetic1": "ˈklæsruːm",
+    "trans": [
+      {
+        "pos": "n. · 三年级下册（新教材）",
+        "cn": "教室"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our classroom is bright and clean.",
+        "cn": "我们的教室明亮又整洁。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-117",
+    "word": "anyone",
+    "phonetic0": "ˈeniwʌn",
+    "phonetic1": "ˈeniwʌn",
+    "trans": [
+      {
+        "pos": "pron. · 三年级下册（新教材）",
+        "cn": "任何人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Is anyone still in the classroom?",
+        "cn": "教室里还有人吗？"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  },
+  {
+    "id": "gz_jk_3b-118",
+    "word": "with care",
+    "phonetic0": "wɪð keə",
+    "phonetic1": "wɪð ker",
+    "trans": [
+      {
+        "pos": "phr. · 三年级下册（新教材）",
+        "cn": "小心地；爱护地"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Always use school things with care.",
+        "cn": "要始终爱护使用学校物品。"
+      }
+    ],
+    "unit": "Unit 8 · A Polite Way"
+  }
+]

@@ -1,0 +1,762 @@
+[
+  {
+    "id": "gz_jk_5b-1",
+    "word": "season",
+    "phonetic0": "ˈsiːzn",
+    "phonetic1": "ˈsiːzn",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "季节"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Which season do you like best?",
+        "cn": "你最喜欢哪个季节？"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-2",
+    "word": "spring",
+    "phonetic0": "sprɪŋ",
+    "phonetic1": "sprɪŋ",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "春季；春天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Spring is warm and full of flowers.",
+        "cn": "春天温暖而且百花盛开。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-3",
+    "word": "summer",
+    "phonetic0": "ˈsʌmə",
+    "phonetic1": "ˈsʌmər",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "夏季；夏天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Summer in Guangzhou is long and hot.",
+        "cn": "广州的夏天又长又热。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-4",
+    "word": "autumn",
+    "phonetic0": "ˈɔːtəm",
+    "phonetic1": "ˈɔːtəm",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "秋季；秋天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Autumn is cool and dry, great for hiking.",
+        "cn": "秋天凉爽干燥，非常适合远足。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-5",
+    "word": "winter",
+    "phonetic0": "ˈwɪntə",
+    "phonetic1": "ˈwɪntər",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "冬季；冬天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "People can go skiing in northern China in winter.",
+        "cn": "冬天人们可以在中国北方滑雪。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-6",
+    "word": "colourful",
+    "phonetic0": "ˈkʌləfl",
+    "phonetic1": "ˈkʌlərfl",
+    "trans": [
+      {
+        "pos": "adj. · 五年级下册",
+        "cn": "色彩鲜艳的；丰富多彩的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The flower market is very colourful.",
+        "cn": "花市五彩缤纷、非常热闹。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-22",
+    "word": "make a snowman",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "堆雪人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I love winter because I can make a snowman.",
+        "cn": "我喜欢冬天，因为可以堆雪人。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-23",
+    "word": "go skiing",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "去滑雪"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We plan to go skiing in Harbin next winter.",
+        "cn": "我们计划明年冬天去哈尔滨滑雪。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-24",
+    "word": "go camping",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "去露营"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Spring is the best time to go camping.",
+        "cn": "春天是去露营的最佳时节。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-25",
+    "word": "plant trees",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "植树"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Students plant trees on the hill in March.",
+        "cn": "学生们三月份在山上植树。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-26",
+    "word": "fly a kite",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "放风筝"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is windy today, perfect to fly a kite.",
+        "cn": "今天有风，非常适合放风筝。"
+      }
+    ],
+    "unit": "Unit 1 · Seasons 四季与活动"
+  },
+  {
+    "id": "gz_jk_5b-7",
+    "word": "underground",
+    "phonetic0": "ˌʌndəˈɡraʊnd",
+    "phonetic1": "ˌʌndərˈɡraʊnd",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "地铁"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Going by underground is fast and convenient.",
+        "cn": "乘地铁出行又快又方便。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-8",
+    "word": "museum",
+    "phonetic0": "mjuˈziːəm",
+    "phonetic1": "mjuˈziːəm",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "博物馆"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We will visit the Guangdong Museum on Sunday.",
+        "cn": "我们星期天要去参观广东省博物馆。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-9",
+    "word": "island",
+    "phonetic0": "ˈaɪlənd",
+    "phonetic1": "ˈaɪlənd",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "岛屿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hainan Island has beautiful beaches.",
+        "cn": "海南岛有美丽的海滩。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-10",
+    "word": "mountain",
+    "phonetic0": "ˈmaʊntən",
+    "phonetic1": "ˈmaʊntn",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "山；山脉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Baiyun Mountain is famous in Guangzhou.",
+        "cn": "白云山在广州非常有名。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-11",
+    "word": "beach",
+    "phonetic0": "biːtʃ",
+    "phonetic1": "biːtʃ",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "海滩"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Children love building sandcastles on the beach.",
+        "cn": "孩子们喜欢在海滩上堆沙堡。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-12",
+    "word": "travel",
+    "phonetic0": "ˈtrævl",
+    "phonetic1": "ˈtrævl",
+    "trans": [
+      {
+        "pos": "v./n. · 五年级下册",
+        "cn": "旅行；旅游"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We plan to travel to Guilin by train.",
+        "cn": "我们计划坐火车去桂林旅游。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-17",
+    "word": "hotel",
+    "phonetic0": "həʊˈtel",
+    "phonetic1": "hoʊˈtel",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "旅馆；酒店"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our hotel is close to the Pearl River.",
+        "cn": "我们住的酒店靠近珠江。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-27",
+    "word": "go mountain climbing",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "去爬山"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My family likes to go mountain climbing on Sundays.",
+        "cn": "我们一家喜欢周日去爬山。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-28",
+    "word": "have a picnic",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "去野餐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We are going to have a picnic in the park.",
+        "cn": "我们打算去公园野餐。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-29",
+    "word": "by underground",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "乘地铁"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We went to Canton Tower by underground.",
+        "cn": "我们乘地铁去了广州塔。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-30",
+    "word": "on foot",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "步行"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My home is near the school, so I go on foot.",
+        "cn": "我家离学校很近，所以我步行上学。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-31",
+    "word": "by plane",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "乘飞机"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It takes three hours to go to Beijing by plane.",
+        "cn": "乘飞机去北京需要三个小时。"
+      }
+    ],
+    "unit": "Unit 2 · Plans & Travel 计划与出行"
+  },
+  {
+    "id": "gz_jk_5b-13",
+    "word": "direction",
+    "phonetic0": "dəˈrekʃn",
+    "phonetic1": "dəˈrekʃn",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "方向；指引"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Could you tell me the direction to the station?",
+        "cn": "你能告诉我去车站的方向吗？"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-14",
+    "word": "hospital",
+    "phonetic0": "ˈhɒspɪtl",
+    "phonetic1": "ˈhɑːspɪtl",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "医院"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn right at the second crossing to reach the hospital.",
+        "cn": "在第二个十字路口右转就到医院了。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-15",
+    "word": "crossing",
+    "phonetic0": "ˈkrɒsɪŋ",
+    "phonetic1": "ˈkrɔːsɪŋ",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "十字路口；人行横道"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Always look left and right at the crossing.",
+        "cn": "在十字路口一定要先左右看。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-16",
+    "word": "bank",
+    "phonetic0": "bæŋk",
+    "phonetic1": "bæŋk",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "银行；河岸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The bank is opposite the post office.",
+        "cn": "银行在邮局的对面。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-32",
+    "word": "turn left",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "向左转"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn left at the first traffic light.",
+        "cn": "在第一个红绿灯处向左转。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-33",
+    "word": "turn right",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "向右转"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn right and you will see the bookstore.",
+        "cn": "向右转你就会看到书店。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-34",
+    "word": "go straight ahead",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "一直往前走"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Go straight ahead for two minutes.",
+        "cn": "一直往前走两分钟。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-35",
+    "word": "cross the street",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "过马路"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Only cross the street when the green light is on.",
+        "cn": "绿灯亮时才能过马路。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-36",
+    "word": "traffic light",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "红绿灯；交通信号灯"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wait patiently at the red traffic light.",
+        "cn": "在红灯前耐心等待。"
+      }
+    ],
+    "unit": "Unit 3 · Directions 问路与指路"
+  },
+  {
+    "id": "gz_jk_5b-18",
+    "word": "safety",
+    "phonetic0": "ˈseɪfti",
+    "phonetic1": "ˈseɪfti",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "安全"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Safety always comes first.",
+        "cn": "安全永远是第一位的。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-19",
+    "word": "sharp",
+    "phonetic0": "ʃɑːp",
+    "phonetic1": "ʃɑːrp",
+    "trans": [
+      {
+        "pos": "adj. · 五年级下册",
+        "cn": "锋利的；尖锐的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not play with sharp knives.",
+        "cn": "不要玩锋利的刀具。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-20",
+    "word": "stranger",
+    "phonetic0": "ˈstreɪndʒə",
+    "phonetic1": "ˈstreɪndʒər",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "陌生人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Never take candy from a stranger.",
+        "cn": "绝对不要拿陌生人给的糖果。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-21",
+    "word": "trouble",
+    "phonetic0": "ˈtrʌbl",
+    "phonetic1": "ˈtrʌbl",
+    "trans": [
+      {
+        "pos": "n. · 五年级下册",
+        "cn": "麻烦；困难"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ask a teacher for help when you are in trouble.",
+        "cn": "遇到困难时向老师求助。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-37",
+    "word": "be careful",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "小心；当心"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be careful! The floor is wet.",
+        "cn": "小心！地板很湿。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-38",
+    "word": "get hurt",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "受伤"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not run on the stairs or you may get hurt.",
+        "cn": "不要在楼梯上奔跑，否则可能会受伤。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-39",
+    "word": "fall down",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "摔倒；跌落"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Watch your step so you do not fall down.",
+        "cn": "看清脚下，免得摔倒。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  },
+  {
+    "id": "gz_jk_5b-40",
+    "word": "in trouble",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 五年级下册",
+        "cn": "处于困境；遇到麻烦"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Call your parents if you are in trouble.",
+        "cn": "如果遇到麻烦请给父母打电话。"
+      }
+    ],
+    "unit": "Unit 4 · Safety First 安全与防护"
+  }
+]

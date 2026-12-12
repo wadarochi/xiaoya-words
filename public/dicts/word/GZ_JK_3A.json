@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "gz_jk_3a-1",
+    "word": "ruler",
+    "phonetic0": "ˈruːlə",
+    "phonetic1": "ˈruːlər",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "尺子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show me your ruler, please.",
+        "cn": "请给我看看你的尺子。"
+      }
+    ],
+    "unit": "Unit 1 · Letters in Our Life"
+  },
+  {
+    "id": "gz_jk_3a-2",
+    "word": "yes",
+    "phonetic0": "jes",
+    "phonetic1": "jes",
+    "trans": [
+      {
+        "pos": "interj. · 三年级上册（新教材）",
+        "cn": "是的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Yes, this is my seat.",
+        "cn": "是的，这是我的座位。"
+      }
+    ],
+    "unit": "Unit 1 · Letters in Our Life"
+  },
+  {
+    "id": "gz_jk_3a-3",
+    "word": "letter",
+    "phonetic0": "ˈletə",
+    "phonetic1": "ˈletər",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "字母；信"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We see English letters in our daily life.",
+        "cn": "我们在日常生活中能看到英文字母。"
+      }
+    ],
+    "unit": "Unit 1 · Letters in Our Life"
+  },
+  {
+    "id": "gz_jk_3a-4",
+    "word": "show me",
+    "phonetic0": "ʃəʊ miː",
+    "phonetic1": "ʃoʊ miː",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "给我看看"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show me the letter A, please.",
+        "cn": "请给我看看字母 A。"
+      }
+    ],
+    "unit": "Unit 1 · Letters in Our Life"
+  },
+  {
+    "id": "gz_jk_3a-5",
+    "word": "Chinese",
+    "phonetic0": "ˌtʃaɪˈniːz",
+    "phonetic1": "ˌtʃaɪˈniːz",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "汉语；中国的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can speak Chinese and English.",
+        "cn": "我会说汉语和英语。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-6",
+    "word": "English",
+    "phonetic0": "ˈɪŋɡlɪʃ",
+    "phonetic1": "ˈɪŋɡlɪʃ",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "英语；英国的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We like our English class.",
+        "cn": "我们喜欢英语课。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-7",
+    "word": "T-shirt",
+    "phonetic0": "ˈtiː ʃɜːt",
+    "phonetic1": "ˈtiː ʃɜːrt",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "T恤衫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "This is a white T-shirt.",
+        "cn": "这是一件白色 T 恤衫。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-8",
+    "word": "chocolate",
+    "phonetic0": "ˈtʃɒklət",
+    "phonetic1": "ˈtʃɔːklət",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "巧克力"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do you like sweet chocolate?",
+        "cn": "你喜欢甜巧克力吗？"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-9",
+    "word": "coffee",
+    "phonetic0": "ˈkɒfi",
+    "phonetic1": "ˈkɔːfi",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "咖啡"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My dad drinks coffee in the morning.",
+        "cn": "我爸爸早上喝咖啡。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-10",
+    "word": "jeep",
+    "phonetic0": "dʒiːp",
+    "phonetic1": "dʒiːp",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "吉普车"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Look! That is a toy jeep.",
+        "cn": "看！那是一辆玩具吉普车。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-11",
+    "word": "tank",
+    "phonetic0": "tæŋk",
+    "phonetic1": "tæŋk",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "坦克"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He draws a small tank on the paper.",
+        "cn": "他在纸上画了一辆小坦克。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-12",
+    "word": "tofu",
+    "phonetic0": "ˈtəʊfuː",
+    "phonetic1": "ˈtoʊfuː",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "豆腐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tofu is a famous Chinese food.",
+        "cn": "豆腐是一种著名的中国食物。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-13",
+    "word": "wonton",
+    "phonetic0": "ˈwɒntɒn",
+    "phonetic1": "ˈwɑːntɑːn",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "馄饨；云吞"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wonton noodles are delicious in Guangzhou.",
+        "cn": "广州的云吞面非常美味。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-14",
+    "word": "salad",
+    "phonetic0": "ˈsæləd",
+    "phonetic1": "ˈsæləd",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "沙拉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I would like some fruit salad.",
+        "cn": "我想要一些水果沙拉。"
+      }
+    ],
+    "unit": "Unit 2 · English and Chinese"
+  },
+  {
+    "id": "gz_jk_3a-15",
+    "word": "boy",
+    "phonetic0": "bɔɪ",
+    "phonetic1": "bɔɪ",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "男孩"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "That tall boy is my new classmate.",
+        "cn": "那个高个子男孩是我的新同学。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-16",
+    "word": "girl",
+    "phonetic0": "ɡɜːl",
+    "phonetic1": "ɡɜːrl",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "女孩"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The girl with glasses is Lily.",
+        "cn": "戴眼镜的女孩是莉莉。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-17",
+    "word": "hello",
+    "phonetic0": "həˈləʊ",
+    "phonetic1": "həˈloʊ",
+    "trans": [
+      {
+        "pos": "interj. · 三年级上册（新教材）",
+        "cn": "你好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hello! Welcome to our school.",
+        "cn": "你好！欢迎来到我们学校。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-18",
+    "word": "welcome",
+    "phonetic0": "ˈwelkəm",
+    "phonetic1": "ˈwelkəm",
+    "trans": [
+      {
+        "pos": "v./interj. · 三年级上册（新教材）",
+        "cn": "欢迎"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Welcome to Class Two!",
+        "cn": "欢迎来到二班！"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-19",
+    "word": "Miss",
+    "phonetic0": "mɪs",
+    "phonetic1": "mɪs",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "小姐；老师（未婚女性）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Good morning, Miss Chen!",
+        "cn": "早上好，陈老师！"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-20",
+    "word": "Mr",
+    "phonetic0": "ˈmɪstə",
+    "phonetic1": "ˈmɪstər",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "先生"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mr Li teaches us English.",
+        "cn": "李老师教我们英语。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-21",
+    "word": "Mrs",
+    "phonetic0": "ˈmɪsɪz",
+    "phonetic1": "ˈmɪsɪz",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "夫人；太太"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mrs Wang is very kind.",
+        "cn": "王太太非常和蔼。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-22",
+    "word": "Ms",
+    "phonetic0": "mɪz",
+    "phonetic1": "mɪz",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "女士"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ms Lin is our new art teacher.",
+        "cn": "林女士是我们的新美术老师。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-23",
+    "word": "first name",
+    "phonetic0": "fɜːst neɪm",
+    "phonetic1": "fɜːrst neɪm",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "名字"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My first name is Xiaoming.",
+        "cn": "我的名字是小明。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-24",
+    "word": "last name",
+    "phonetic0": "lɑːst neɪm",
+    "phonetic1": "læst neɪm",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "姓氏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Her last name is Zhang.",
+        "cn": "她姓张。"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-25",
+    "word": "good morning",
+    "phonetic0": "ɡʊd ˈmɔːnɪŋ",
+    "phonetic1": "ɡʊd ˈmɔːrnɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "早上好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Good morning, everyone!",
+        "cn": "大家早上好！"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-26",
+    "word": "nice to meet you",
+    "phonetic0": "naɪs tuː miːt juː",
+    "phonetic1": "naɪs tuː miːt juː",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "很高兴认识你"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hi, I am Sam. Nice to meet you!",
+        "cn": "嗨，我是山姆。很高兴认识你！"
+      }
+    ],
+    "unit": "Unit 3 · Who's Who?"
+  },
+  {
+    "id": "gz_jk_3a-27",
+    "word": "red",
+    "phonetic0": "red",
+    "phonetic1": "red",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "红色（的）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Colour the letter R red.",
+        "cn": "把字母 R 涂成红色。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-28",
+    "word": "yellow",
+    "phonetic0": "ˈjeləʊ",
+    "phonetic1": "ˈjeloʊ",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "黄色（的）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I have a yellow pencil.",
+        "cn": "我有一支黄色的铅笔。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-29",
+    "word": "green",
+    "phonetic0": "ɡriːn",
+    "phonetic1": "ɡriːn",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "绿色（的）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The leaves are fresh and green.",
+        "cn": "树叶又新鲜又绿。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-30",
+    "word": "blue",
+    "phonetic0": "bluː",
+    "phonetic1": "bluː",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "蓝色（的）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The sky is bright blue today.",
+        "cn": "今天天空湛蓝。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-31",
+    "word": "white",
+    "phonetic0": "waɪt",
+    "phonetic1": "waɪt",
+    "trans": [
+      {
+        "pos": "n./adj. · 三年级上册（新教材）",
+        "cn": "白色（的）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She wears a clean white shirt.",
+        "cn": "她穿着一件干净的白衬衫。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-32",
+    "word": "OK",
+    "phonetic0": "ˌəʊˈkeɪ",
+    "phonetic1": "ˌoʊˈkeɪ",
+    "trans": [
+      {
+        "pos": "interj. · 三年级上册（新教材）",
+        "cn": "好的；行"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "OK, let us colour it blue.",
+        "cn": "好的，我们把它涂成蓝色吧。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-33",
+    "word": "keyboard",
+    "phonetic0": "ˈkiːbɔːd",
+    "phonetic1": "ˈkiːbɔːrd",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "键盘"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Find the letters on the keyboard.",
+        "cn": "在键盘上找到这些字母。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-34",
+    "word": "colour pencils",
+    "phonetic0": "ˈkʌlə ˈpenslz",
+    "phonetic1": "ˈkʌlər ˈpenslz",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "彩色铅笔"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Take out your colour pencils, please.",
+        "cn": "请拿出你的彩色铅笔。"
+      }
+    ],
+    "unit": "Unit 4 · Colour a Keyboard"
+  },
+  {
+    "id": "gz_jk_3a-35",
+    "word": "zero",
+    "phonetic0": "ˈzɪərəʊ",
+    "phonetic1": "ˈzɪroʊ",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "零"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The password starts with zero.",
+        "cn": "密码以零开头。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-36",
+    "word": "one",
+    "phonetic0": "wʌn",
+    "phonetic1": "wʌn",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "一"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I have one new book.",
+        "cn": "我有一本新书。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-37",
+    "word": "two",
+    "phonetic0": "tuː",
+    "phonetic1": "tuː",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "二"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There are two pencils on the desk.",
+        "cn": "书桌上有两支铅笔。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-38",
+    "word": "three",
+    "phonetic0": "θriː",
+    "phonetic1": "θriː",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "三"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Count from one to three.",
+        "cn": "从一数到三。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-39",
+    "word": "four",
+    "phonetic0": "fɔː",
+    "phonetic1": "fɔːr",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "四"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have four lessons this morning.",
+        "cn": "我们今天上午有四节课。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-40",
+    "word": "five",
+    "phonetic0": "faɪv",
+    "phonetic1": "faɪv",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "五"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Give me five!",
+        "cn": "击掌！"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-41",
+    "word": "six",
+    "phonetic0": "sɪks",
+    "phonetic1": "sɪks",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "六"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Number six is my lucky number.",
+        "cn": "数字六是我的幸运数字。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-42",
+    "word": "seven",
+    "phonetic0": "ˈsevn",
+    "phonetic1": "ˈsevn",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "七"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There are seven days in a week.",
+        "cn": "一周有七天。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-43",
+    "word": "eight",
+    "phonetic0": "eɪt",
+    "phonetic1": "eɪt",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "八"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "School begins at eight.",
+        "cn": "学校八点开始上课。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-44",
+    "word": "nine",
+    "phonetic0": "naɪn",
+    "phonetic1": "naɪn",
+    "trans": [
+      {
+        "pos": "num. · 三年级上册（新教材）",
+        "cn": "九"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She is nine years old.",
+        "cn": "她九岁了。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-45",
+    "word": "library",
+    "phonetic0": "ˈlaɪbrəri",
+    "phonetic1": "ˈlaɪbreri",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "图书馆"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We read books quietly in the library.",
+        "cn": "我们在图书馆安静看书。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-46",
+    "word": "again",
+    "phonetic0": "əˈɡen",
+    "phonetic1": "əˈɡen",
+    "trans": [
+      {
+        "pos": "adv. · 三年级上册（新教材）",
+        "cn": "再；又"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Can you say that again, please?",
+        "cn": "请问你能再说一遍吗？"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-47",
+    "word": "password",
+    "phonetic0": "ˈpɑːswɜːd",
+    "phonetic1": "ˈpæswɜːrd",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "密码"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not tell strangers your password.",
+        "cn": "不要告诉陌生人你的密码。"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-48",
+    "word": "say that again",
+    "phonetic0": "seɪ ðæt əˈɡen",
+    "phonetic1": "seɪ ðæt əˈɡen",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "再说一遍"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sorry, can you say that again?",
+        "cn": "抱歉，你能再说一遍吗？"
+      }
+    ],
+    "unit": "Unit 5 · Set a Password"
+  },
+  {
+    "id": "gz_jk_3a-49",
+    "word": "its",
+    "phonetic0": "ɪts",
+    "phonetic1": "ɪts",
+    "trans": [
+      {
+        "pos": "pron. · 三年级上册（新教材）",
+        "cn": "它的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Look at the panda and its black ears.",
+        "cn": "看这只熊猫和它黑色的耳朵。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-50",
+    "word": "face",
+    "phonetic0": "feɪs",
+    "phonetic1": "feɪs",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "脸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Draw a big round face.",
+        "cn": "画一张又大又圆的脸。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-51",
+    "word": "ear",
+    "phonetic0": "ɪə",
+    "phonetic1": "ɪr",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "耳朵"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A rabbit has two long ears.",
+        "cn": "兔子有两只长耳朵。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-52",
+    "word": "nose",
+    "phonetic0": "nəʊz",
+    "phonetic1": "noʊz",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "鼻子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The clown has a red nose.",
+        "cn": "小丑有一个红鼻子。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-53",
+    "word": "eye",
+    "phonetic0": "aɪ",
+    "phonetic1": "aɪ",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "眼睛"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Draw two bright eyes.",
+        "cn": "画两只明亮的眼睛。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-54",
+    "word": "mouth",
+    "phonetic0": "maʊθ",
+    "phonetic1": "maʊθ",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "嘴巴"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It has a happy smiling mouth.",
+        "cn": "它有一张开心的笑嘴。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-55",
+    "word": "draw a picture",
+    "phonetic0": "drɔː ə ˈpɪktʃə",
+    "phonetic1": "drɔː ə ˈpɪktʃər",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "画一幅画"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can draw a picture of a cute cat.",
+        "cn": "我会画一只可爱的小猫。"
+      }
+    ],
+    "unit": "Unit 6 · I Can Draw"
+  },
+  {
+    "id": "gz_jk_3a-56",
+    "word": "body",
+    "phonetic0": "ˈbɒdi",
+    "phonetic1": "ˈbɑːdi",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "身体"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn your body to face the speaker.",
+        "cn": "转过身体面向说话的人。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-57",
+    "word": "face the speaker",
+    "phonetic0": "feɪs ðə ˈspiːkə",
+    "phonetic1": "feɪs ðə ˈspiːkər",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "面向说话者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Good listeners always face the speaker.",
+        "cn": "好的倾听者总是面向说话者。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-58",
+    "word": "nod my head",
+    "phonetic0": "nɒd maɪ hed",
+    "phonetic1": "nɑːd maɪ hed",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "点头"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I nod my head when I understand.",
+        "cn": "我听懂时会点头。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-59",
+    "word": "keep quiet",
+    "phonetic0": "kiːp ˈkwaɪət",
+    "phonetic1": "kiːp ˈkwaɪət",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "保持安静"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please keep quiet in class.",
+        "cn": "请在课堂上保持安静。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-60",
+    "word": "listen to my teacher",
+    "phonetic0": "ˈlɪsn tuː maɪ ˈtiːtʃə",
+    "phonetic1": "ˈlɪsn tuː maɪ ˈtiːtʃər",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "听老师讲课"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I listen to my teacher carefully.",
+        "cn": "我认真听老师讲课。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-61",
+    "word": "put up my hand",
+    "phonetic0": "pʊt ʌp maɪ hænd",
+    "phonetic1": "pʊt ʌp maɪ hænd",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "举手"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Put up my hand before I speak.",
+        "cn": "发言前先举手。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-62",
+    "word": "wait your turn",
+    "phonetic0": "weɪt jɔː tɜːn",
+    "phonetic1": "weɪt jʊr tɜːrn",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "等待轮到你"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be polite and wait your turn.",
+        "cn": "要有礼貌，等待轮到你。"
+      }
+    ],
+    "unit": "Unit 7 · Be a Good Listener"
+  },
+  {
+    "id": "gz_jk_3a-63",
+    "word": "deer",
+    "phonetic0": "dɪə",
+    "phonetic1": "dɪr",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "鹿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The deer runs fast in the forest.",
+        "cn": "鹿在森林里跑得很快。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-64",
+    "word": "tiger",
+    "phonetic0": "ˈtaɪɡə",
+    "phonetic1": "ˈtaɪɡər",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "老虎"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A tiger is strong and brave.",
+        "cn": "老虎强壮又勇敢。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-65",
+    "word": "rabbit",
+    "phonetic0": "ˈræbɪt",
+    "phonetic1": "ˈræbɪt",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "兔子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Jump like a little rabbit!",
+        "cn": "像小兔子一样跳吧！"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-66",
+    "word": "move",
+    "phonetic0": "muːv",
+    "phonetic1": "muːv",
+    "trans": [
+      {
+        "pos": "v. · 三年级上册（新教材）",
+        "cn": "移动；活动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Move your arms up and down.",
+        "cn": "上下活动你的手臂。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-67",
+    "word": "arm",
+    "phonetic0": "ɑːm",
+    "phonetic1": "ɑːrm",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "手臂"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Stretch your arms wide.",
+        "cn": "把手臂张开伸展。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-68",
+    "word": "leg",
+    "phonetic0": "leɡ",
+    "phonetic1": "leɡ",
+    "trans": [
+      {
+        "pos": "n. · 三年级上册（新教材）",
+        "cn": "腿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Lift your left leg slowly.",
+        "cn": "慢慢抬起你的左腿。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-69",
+    "word": "fly like a bird",
+    "phonetic0": "flaɪ laɪk ə bɜːd",
+    "phonetic1": "flaɪ laɪk ə bɜːrd",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "像小鸟一样飞翔"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Open your arms and fly like a bird.",
+        "cn": "张开双臂，像小鸟一样飞翔。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-70",
+    "word": "run like a horse",
+    "phonetic0": "rʌn laɪk ə hɔːs",
+    "phonetic1": "rʌn laɪk ə hɔːrs",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "像马一样奔跑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us run like a horse on the grass.",
+        "cn": "我们在草地上像马一样奔跑吧。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-71",
+    "word": "swim like a fish",
+    "phonetic0": "swɪm laɪk ə fɪʃ",
+    "phonetic1": "swɪm laɪk ə fɪʃ",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "像鱼一样游泳"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Move your hands and swim like a fish.",
+        "cn": "摆动双手，像鱼一样游泳。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-72",
+    "word": "jump like a monkey",
+    "phonetic0": "dʒʌmp laɪk ə ˈmʌŋki",
+    "phonetic1": "dʒʌmp laɪk ə ˈmʌŋki",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "像猴子一样跳跃"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The kids love to jump like a monkey.",
+        "cn": "孩子们喜欢像猴子一样跳。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  },
+  {
+    "id": "gz_jk_3a-73",
+    "word": "walk like a bear",
+    "phonetic0": "wɔːk laɪk ə beə",
+    "phonetic1": "wɔːk laɪk ə ber",
+    "trans": [
+      {
+        "pos": "phr. · 三年级上册（新教材）",
+        "cn": "像熊一样走路"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Now walk like a bear slowly.",
+        "cn": "现在像熊一样慢慢走。"
+      }
+    ],
+    "unit": "Unit 8 · It's Time to Exercise!"
+  }
+]

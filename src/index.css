@@ -1,0 +1,208 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --tw-bg: #F6F7F4;
+  --tw-bg-glass: rgba(252, 253, 250, 0.82);
+  --tw-surface: #FFFFFF;
+  --tw-surface-glass: rgba(255, 255, 255, 0.88);
+  --tw-elevated: rgba(241, 245, 242, 0.88);
+  --tw-hover: rgba(15, 23, 42, 0.045);
+  --tw-border: rgba(203, 213, 207, 0.85);
+  --tw-border-subtle: rgba(226, 232, 228, 0.85);
+  --tw-text: #15221E;
+  --tw-text-secondary: #374942;
+  --tw-text-muted: #61746C;
+  --tw-accent: #1B7F6E;
+  --tw-accent-hover: #14685A;
+  --tw-accent-text: #147463;
+  --tw-accent-soft: rgba(27, 127, 110, 0.11);
+  --tw-accent-fg: #FFFFFF;
+  --tw-phrase: #9A5B25;
+  --tw-scrim: linear-gradient(180deg, rgba(251, 252, 249, 0.48) 0%, rgba(251, 252, 249, 0.30) 48%, rgba(246, 249, 243, 0.42) 100%);
+  --tw-card-shadow: 0 8px 30px -12px rgba(21, 34, 30, 0.12), 0 1px 2px rgba(21, 34, 30, 0.04);
+}
+
+/* 1. 黑曜石墨 Obsidian Carbon */
+html.dark,
+html.dark[data-dark-theme="obsidian"] {
+  color-scheme: dark;
+  --tw-bg: #0B0C0E;
+  --tw-bg-glass: rgba(13, 15, 19, 0.82);
+  --tw-surface: #14161A;
+  --tw-surface-glass: rgba(20, 22, 27, 0.84);
+  --tw-elevated: rgba(30, 34, 42, 0.88);
+  --tw-hover: rgba(255, 255, 255, 0.06);
+  --tw-border: rgba(56, 63, 76, 0.72);
+  --tw-border-subtle: rgba(38, 43, 52, 0.72);
+  --tw-text: #F3F4F6;
+  --tw-text-secondary: #D1D5DB;
+  --tw-text-muted: #939BA8;
+  --tw-accent: #38BDF8;
+  --tw-accent-hover: #7DD3FC;
+  --tw-accent-text: #38BDF8;
+  --tw-accent-soft: rgba(56, 189, 248, 0.15);
+  --tw-accent-fg: #082F49;
+  --tw-phrase: #DFB982;
+  --tw-scrim: linear-gradient(180deg, rgba(9, 11, 16, 0.56) 0%, rgba(9, 11, 16, 0.42) 50%, rgba(9, 11, 16, 0.58) 100%);
+  --tw-card-shadow: 0 12px 36px -14px rgba(0, 0, 0, 0.52);
+}
+
+/* 2. 暖咖纸墨 Warm Espresso */
+html.dark[data-dark-theme="espresso"] {
+  --tw-bg: #141210;
+  --tw-bg-glass: rgba(22, 19, 16, 0.84);
+  --tw-surface: #1E1B18;
+  --tw-surface-glass: rgba(30, 27, 24, 0.85);
+  --tw-elevated: rgba(44, 39, 34, 0.88);
+  --tw-hover: rgba(245, 239, 230, 0.06);
+  --tw-border: rgba(74, 65, 56, 0.75);
+  --tw-border-subtle: rgba(52, 46, 40, 0.75);
+  --tw-text: #F5EFE6;
+  --tw-text-secondary: #D9CFC2;
+  --tw-text-muted: #A99E92;
+  --tw-accent: #E5A93C;
+  --tw-accent-hover: #F0BC5E;
+  --tw-accent-text: #F0BC5E;
+  --tw-accent-soft: rgba(229, 169, 60, 0.16);
+  --tw-accent-fg: #1F1607;
+  --tw-phrase: #8CC5B5;
+  --tw-scrim: linear-gradient(180deg, rgba(20, 16, 13, 0.58) 0%, rgba(20, 16, 13, 0.44) 50%, rgba(20, 16, 13, 0.60) 100%);
+  --tw-card-shadow: 0 12px 36px -14px rgba(0, 0, 0, 0.55);
+}
+
+/* 3. 森林苔墨 Deep Forest */
+html.dark[data-dark-theme="forest"] {
+  --tw-bg: #0C1412;
+  --tw-bg-glass: rgba(13, 23, 20, 0.82);
+  --tw-surface: #13201D;
+  --tw-surface-glass: rgba(19, 33, 29, 0.83);
+  --tw-elevated: rgba(29, 48, 43, 0.88);
+  --tw-hover: rgba(236, 245, 242, 0.06);
+  --tw-border: rgba(52, 82, 74, 0.72);
+  --tw-border-subtle: rgba(34, 56, 50, 0.72);
+  --tw-text: #ECF5F2;
+  --tw-text-secondary: #C8DDD6;
+  --tw-text-muted: #90AEA5;
+  --tw-accent: #34D399;
+  --tw-accent-hover: #6EE7B7;
+  --tw-accent-text: #34D399;
+  --tw-accent-soft: rgba(52, 211, 153, 0.16);
+  --tw-accent-fg: #052E1E;
+  --tw-phrase: #E2C18C;
+  --tw-scrim: linear-gradient(180deg, rgba(10, 20, 17, 0.52) 0%, rgba(10, 20, 17, 0.38) 50%, rgba(10, 20, 17, 0.54) 100%);
+  --tw-card-shadow: 0 12px 36px -14px rgba(0, 0, 0, 0.5);
+}
+
+/* 4. 北欧极夜 Nordic Frost */
+html.dark[data-dark-theme="nordic"] {
+  --tw-bg: #1E222A;
+  --tw-bg-glass: rgba(27, 32, 41, 0.82);
+  --tw-surface: #262B35;
+  --tw-surface-glass: rgba(34, 40, 51, 0.84);
+  --tw-elevated: rgba(47, 54, 68, 0.88);
+  --tw-hover: rgba(236, 239, 244, 0.06);
+  --tw-border: rgba(74, 84, 104, 0.72);
+  --tw-border-subtle: rgba(55, 62, 77, 0.72);
+  --tw-text: #ECEFF4;
+  --tw-text-secondary: #D8DEE9;
+  --tw-text-muted: #9FAAC0;
+  --tw-accent: #88C0D0;
+  --tw-accent-hover: #A3D1DF;
+  --tw-accent-text: #88C0D0;
+  --tw-accent-soft: rgba(136, 192, 208, 0.17);
+  --tw-accent-fg: #142229;
+  --tw-phrase: #D8B88A;
+  --tw-scrim: linear-gradient(180deg, rgba(20, 26, 36, 0.50) 0%, rgba(20, 26, 36, 0.36) 50%, rgba(20, 26, 36, 0.52) 100%);
+  --tw-card-shadow: 0 12px 36px -14px rgba(8, 12, 20, 0.48);
+}
+
+/* 5. 午夜靛墨 Midnight Ink */
+html.dark[data-dark-theme="indigo"] {
+  --tw-bg: #0F1019;
+  --tw-bg-glass: rgba(16, 18, 29, 0.82);
+  --tw-surface: #171926;
+  --tw-surface-glass: rgba(23, 26, 40, 0.84);
+  --tw-elevated: rgba(34, 38, 56, 0.88);
+  --tw-hover: rgba(241, 242, 250, 0.06);
+  --tw-border: rgba(59, 65, 96, 0.72);
+  --tw-border-subtle: rgba(40, 44, 64, 0.72);
+  --tw-text: #F1F2FA;
+  --tw-text-secondary: #CFD2E6;
+  --tw-text-muted: #9499B5;
+  --tw-accent: #818CF8;
+  --tw-accent-hover: #A5B4FC;
+  --tw-accent-text: #A5B4FC;
+  --tw-accent-soft: rgba(129, 140, 248, 0.17);
+  --tw-accent-fg: #11132B;
+  --tw-phrase: #87D3C5;
+  --tw-scrim: linear-gradient(180deg, rgba(13, 15, 26, 0.54) 0%, rgba(13, 15, 26, 0.40) 50%, rgba(13, 15, 26, 0.56) 100%);
+  --tw-card-shadow: 0 12px 36px -14px rgba(4, 6, 16, 0.55);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--tw-bg);
+    color: var(--tw-text);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .dark body {
+    letter-spacing: 0.01em;
+  }
+}
+
+.tw-glass-card {
+  background-color: var(--tw-surface-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--tw-card-shadow);
+}
+
+@keyframes key-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-5px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+.animate-key-shake {
+  animation: key-shake 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-key-shake {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

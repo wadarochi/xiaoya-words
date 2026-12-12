@@ -1,0 +1,6 @@
+{
+  "name": "TypeWords Studio",
+  "description": "专注的英语打字背词与文章跟打工作台，内置 FSRS 间隔重复记忆、本地词库管理与 Gemini AI 助学解析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

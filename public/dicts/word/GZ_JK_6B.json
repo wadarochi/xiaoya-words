@@ -1,0 +1,762 @@
+[
+  {
+    "id": "gz_jk_6b-1",
+    "word": "tortoise",
+    "phonetic0": "ˈtɔːtəs",
+    "phonetic1": "ˈtɔːrtəs",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "乌龟"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The slow tortoise kept walking and won the race.",
+        "cn": "慢慢爬的乌龟坚持不懈，赢得了比赛。"
+      }
+    ],
+    "unit": "Unit 1 · Stories & Fables 寓言与故事"
+  },
+  {
+    "id": "gz_jk_6b-2",
+    "word": "hare",
+    "phonetic0": "heə",
+    "phonetic1": "her",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "野兔"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The proud hare took a nap under a tree.",
+        "cn": "骄傲的野兔在树下打了个盹。"
+      }
+    ],
+    "unit": "Unit 1 · Stories & Fables 寓言与故事"
+  },
+  {
+    "id": "gz_jk_6b-22",
+    "word": "in a hurry",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "匆忙地；急忙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Never do your homework in a hurry.",
+        "cn": "千万不要匆匆忙忙应付作业。"
+      }
+    ],
+    "unit": "Unit 1 · Stories & Fables 寓言与故事"
+  },
+  {
+    "id": "gz_jk_6b-23",
+    "word": "from then on",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "从那时起"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "From then on, the boy studied much harder.",
+        "cn": "从那时起，这个男孩学习努力多了。"
+      }
+    ],
+    "unit": "Unit 1 · Stories & Fables 寓言与故事"
+  },
+  {
+    "id": "gz_jk_6b-24",
+    "word": "wait for",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "等待"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not just wait for another hare to appear.",
+        "cn": "不要只是守株待兔。"
+      }
+    ],
+    "unit": "Unit 1 · Stories & Fables 寓言与故事"
+  },
+  {
+    "id": "gz_jk_6b-25",
+    "word": "all day long",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "一整天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The farmer sat in the field all day long.",
+        "cn": "农夫一整天都坐在田地里。"
+      }
+    ],
+    "unit": "Unit 1 · Stories & Fables 寓言与故事"
+  },
+  {
+    "id": "gz_jk_6b-3",
+    "word": "kangaroo",
+    "phonetic0": "ˌkæŋɡəˈruː",
+    "phonetic1": "ˌkæŋɡəˈruː",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "袋鼠"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The kangaroo is a famous animal from Australia.",
+        "cn": "袋鼠是来自澳大利亚的著名动物。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-4",
+    "word": "koala",
+    "phonetic0": "kəʊˈɑːlə",
+    "phonetic1": "koʊˈɑːlə",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "考拉；树袋熊"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A koala sleeps in eucalyptus trees for many hours.",
+        "cn": "考拉会在桉树上睡很多个小时。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-5",
+    "word": "whale",
+    "phonetic0": "weɪl",
+    "phonetic1": "weɪl",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "鲸鱼"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The blue whale is the largest animal on Earth.",
+        "cn": "蓝鲸是地球上最大的动物。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-6",
+    "word": "panda",
+    "phonetic0": "ˈpændə",
+    "phonetic1": "ˈpændə",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "大熊猫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Giant pandas live mainly on bamboo.",
+        "cn": "大熊猫主要以竹子为食。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-7",
+    "word": "disappear",
+    "phonetic0": "ˌdɪsəˈpɪə",
+    "phonetic1": "ˌdɪsəˈpɪr",
+    "trans": [
+      {
+        "pos": "v. · 六年级下册",
+        "cn": "消失；灭绝"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Many wild animals may disappear if we pollute forests.",
+        "cn": "如果我们污染森林，许多野生动物可能会消失。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-8",
+    "word": "forest",
+    "phonetic0": "ˈfɒrɪst",
+    "phonetic1": "ˈfɔːrɪst",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "森林"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Forests provide homes for thousands of animals.",
+        "cn": "森林为成千上万的动物提供家园。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-26",
+    "word": "in danger",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "处于危险中；濒危"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Many wild animals are in danger today.",
+        "cn": "如今许多野生动物正处于濒危状态。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-27",
+    "word": "cut down",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "砍伐；削减"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "People should not cut down too many forest trees.",
+        "cn": "人们不应该砍伐太多森林树木。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-28",
+    "word": "live on",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "以……为食；靠……生活"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Giant pandas live on bamboo shoots.",
+        "cn": "大熊猫以竹笋为食。"
+      }
+    ],
+    "unit": "Unit 2 · Wild Animals 动物与保护"
+  },
+  {
+    "id": "gz_jk_6b-9",
+    "word": "scientist",
+    "phonetic0": "ˈsaɪəntɪst",
+    "phonetic1": "ˈsaɪəntɪst",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "科学家"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Yuan Longping was a great Chinese scientist.",
+        "cn": "袁隆平是一位伟大的中国科学家。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-10",
+    "word": "inventor",
+    "phonetic0": "ɪnˈventə",
+    "phonetic1": "ɪnˈventər",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "发明家"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Thomas Edison was a famous inventor.",
+        "cn": "托马斯·爱迪生是一位著名的发明家。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-11",
+    "word": "musician",
+    "phonetic0": "mjuˈzɪʃn",
+    "phonetic1": "mjuˈzɪʃn",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "音乐家"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Xian Xinghai was a famous Chinese musician.",
+        "cn": "冼星海是中国著名的音乐家。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-12",
+    "word": "leader",
+    "phonetic0": "ˈliːdə",
+    "phonetic1": "ˈliːdər",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "领袖；领导者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dr Sun Yatsen was a great leader in Chinese history.",
+        "cn": "孙中山先生是中国历史上一位伟大的领袖。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-13",
+    "word": "famous",
+    "phonetic0": "ˈfeɪməs",
+    "phonetic1": "ˈfeɪməs",
+    "trans": [
+      {
+        "pos": "adj. · 六年级下册",
+        "cn": "著名的；出名的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guangzhou is famous for its delicious food.",
+        "cn": "广州以其美食闻名。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-29",
+    "word": "be born",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "出生"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dr Sun Yatsen was born in Guangdong.",
+        "cn": "孙中山先生出生于广东。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-30",
+    "word": "make a difference",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "产生积极影响；大有作为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Small acts of kindness can make a difference.",
+        "cn": "小小的善举也能带来改变。"
+      }
+    ],
+    "unit": "Unit 3 · Famous People 杰出人物"
+  },
+  {
+    "id": "gz_jk_6b-14",
+    "word": "polite",
+    "phonetic0": "pəˈlaɪt",
+    "phonetic1": "pəˈlaɪt",
+    "trans": [
+      {
+        "pos": "adj. · 六年级下册",
+        "cn": "有礼貌的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is polite to say please and thank you.",
+        "cn": "说“请”和“谢谢”是有礼貌的表现。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-15",
+    "word": "impolite",
+    "phonetic0": "ˌɪmpəˈlaɪt",
+    "phonetic1": "ˌɪmpəˈlaɪt",
+    "trans": [
+      {
+        "pos": "adj. · 六年级下册",
+        "cn": "不礼貌的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is impolite to laugh at others.",
+        "cn": "嘲笑别人是不礼貌的。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-16",
+    "word": "manner",
+    "phonetic0": "ˈmænə",
+    "phonetic1": "ˈmænər",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "礼貌；方式（常用复数 manners）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Good manners make everyone feel welcome.",
+        "cn": "良好的礼仪让每个人都感到舒心。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-31",
+    "word": "wait in line",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "排队等候"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please wait in line when getting on the bus.",
+        "cn": "上公交车时请排队等候。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-32",
+    "word": "keep quiet",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "保持安静"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Remember to keep quiet in the reading room.",
+        "cn": "在阅览室记得保持安静。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-33",
+    "word": "laugh at",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "嘲笑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We should help classmates instead of laughing at them.",
+        "cn": "我们应该帮助同学，而不是嘲笑他们。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-34",
+    "word": "give your seat to",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "给……让座"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Always give your seat to old people on the bus.",
+        "cn": "在公交车上要主动给老人让座。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-35",
+    "word": "throw away",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "扔掉；丢弃"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not throw away rubbish on the ground.",
+        "cn": "不要把垃圾随手扔在地上。"
+      }
+    ],
+    "unit": "Unit 4 · Good Manners 文明礼仪"
+  },
+  {
+    "id": "gz_jk_6b-17",
+    "word": "capital",
+    "phonetic0": "ˈkæpɪtl",
+    "phonetic1": "ˈkæpɪtl",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "首都；省会"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Beijing is the capital of China.",
+        "cn": "北京是中国的首都。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-18",
+    "word": "airport",
+    "phonetic0": "ˈeəpɔːt",
+    "phonetic1": "ˈerpɔːrt",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "机场"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We arrived at Baiyun Airport two hours early.",
+        "cn": "我们提前两小时到达白云机场。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-19",
+    "word": "passport",
+    "phonetic0": "ˈpɑːspɔːt",
+    "phonetic1": "ˈpæspɔːrt",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "护照"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not forget to bring your passport when travelling abroad.",
+        "cn": "出国旅行时别忘了带护照。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-20",
+    "word": "abroad",
+    "phonetic0": "əˈbrɔːd",
+    "phonetic1": "əˈbrɔːd",
+    "trans": [
+      {
+        "pos": "adv. · 六年级下册",
+        "cn": "在国外；到国外"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She hopes to study abroad one day.",
+        "cn": "她希望有一天能出国深造。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-21",
+    "word": "nature",
+    "phonetic0": "ˈneɪtʃə",
+    "phonetic1": "ˈneɪtʃər",
+    "trans": [
+      {
+        "pos": "n. · 六年级下册",
+        "cn": "大自然；自然界"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We should love and protect nature.",
+        "cn": "我们应该热爱并保护大自然。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-36",
+    "word": "go sightseeing",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "去观光游览"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We plan to go sightseeing in Sydney this summer.",
+        "cn": "我们今年夏天计划去悉尼观光。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-37",
+    "word": "book a ticket",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "订票"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dad will book a ticket online tonight.",
+        "cn": "爸爸今晚会在网上订票。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-38",
+    "word": "look forward to",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "期待；盼望"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I look forward to visiting the Science Center.",
+        "cn": "我非常期待参观科学中心。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-39",
+    "word": "all over the world",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "全世界；世界各地"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tourists from all over the world visit Guangzhou.",
+        "cn": "来自世界各地的游客都会造访广州。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  },
+  {
+    "id": "gz_jk_6b-40",
+    "word": "natural beauty",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语 · 六年级下册",
+        "cn": "自然风光；自然之美"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "New Zealand is famous for its natural beauty.",
+        "cn": "新西兰以其自然风光而闻名。"
+      }
+    ],
+    "unit": "Unit 5 · Travel Abroad 世界与旅游"
+  }
+]

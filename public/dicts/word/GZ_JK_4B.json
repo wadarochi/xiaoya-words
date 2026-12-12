@@ -1,0 +1,3327 @@
+[
+  {
+    "id": "gz_jk_4b-1",
+    "word": "sun",
+    "phonetic0": "sʌn",
+    "phonetic1": "sʌn",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "太阳"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Plants need warm sun and water.",
+        "cn": "植物需要温暖的阳光和水分。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-2",
+    "word": "strong",
+    "phonetic0": "strɒŋ",
+    "phonetic1": "strɔːŋ",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "强烈的；强壮的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bamboo does not break in strong wind.",
+        "cn": "竹子在强风中也不会折断。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-3",
+    "word": "wind",
+    "phonetic0": "wɪnd",
+    "phonetic1": "wɪnd",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "风"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A cool wind blows across the garden.",
+        "cn": "一阵凉风吹过花园。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-4",
+    "word": "fruit",
+    "phonetic0": "fruːt",
+    "phonetic1": "fruːt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "水果"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is a big fruit tree in our school.",
+        "cn": "我们学校里有一棵大果树。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-5",
+    "word": "thin",
+    "phonetic0": "θɪn",
+    "phonetic1": "θɪn",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "薄的；细瘦的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The bamboo leaves are long and thin.",
+        "cn": "竹叶又长又细。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-6",
+    "word": "tall",
+    "phonetic0": "tɔːl",
+    "phonetic1": "tɔːl",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "高的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The trees in the garden are very tall.",
+        "cn": "花园里的树非常高。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-7",
+    "word": "grass",
+    "phonetic0": "ɡrɑːs",
+    "phonetic1": "ɡræs",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "草；草地"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep off the green grass, please.",
+        "cn": "请勿践踏绿草地。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-8",
+    "word": "vegetable",
+    "phonetic0": "ˈvedʒtəbl",
+    "phonetic1": "ˈvedʒtəbl",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "蔬菜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We grow fresh vegetables in class.",
+        "cn": "我们班种了新鲜蔬菜。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-9",
+    "word": "grow",
+    "phonetic0": "ɡrəʊ",
+    "phonetic1": "ɡroʊ",
+    "trans": [
+      {
+        "pos": "v. · 四年级下册（新教材）",
+        "cn": "种植；生长"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Carrots are easy to grow.",
+        "cn": "胡萝卜很容易种植。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-10",
+    "word": "carrot",
+    "phonetic0": "ˈkærət",
+    "phonetic1": "ˈkærət",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "胡萝卜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Rabbits love sweet carrots.",
+        "cn": "兔子喜欢吃甜甜的胡萝卜。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-11",
+    "word": "fresh",
+    "phonetic0": "freʃ",
+    "phonetic1": "freʃ",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "新鲜的；清新的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We picked fresh tomatoes today.",
+        "cn": "我们今天摘了新鲜的番茄。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-12",
+    "word": "bamboo",
+    "phonetic0": "ˌbæmˈbuː",
+    "phonetic1": "ˌbæmˈbuː",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "竹子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bamboo grows very fast in spring.",
+        "cn": "竹子在春天长得很快。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-13",
+    "word": "winter",
+    "phonetic0": "ˈwɪntə",
+    "phonetic1": "ˈwɪntər",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "冬季"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Some plants stay green in winter.",
+        "cn": "有些植物在冬天依然常青。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-14",
+    "word": "summer",
+    "phonetic0": "ˈsʌmə",
+    "phonetic1": "ˈsʌmər",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "夏季"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Summer is hot and sunny in Guangzhou.",
+        "cn": "广州的夏天炎热且阳光充足。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-15",
+    "word": "apple",
+    "phonetic0": "ˈæpl",
+    "phonetic1": "ˈæpl",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "苹果"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "An apple a day keeps the doctor away.",
+        "cn": "一天一苹果，医生远离我。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-16",
+    "word": "umbrella",
+    "phonetic0": "ʌmˈbrelə",
+    "phonetic1": "ʌmˈbrelə",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "雨伞"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The big tree looks like a green umbrella.",
+        "cn": "这棵大树看起来像一把绿伞。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-17",
+    "word": "delicious",
+    "phonetic0": "dɪˈlɪʃəs",
+    "phonetic1": "dɪˈlɪʃəs",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "美味的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Fresh fruit from the garden is delicious.",
+        "cn": "花园里的新鲜水果非常美味。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-18",
+    "word": "live",
+    "phonetic0": "lɪv",
+    "phonetic1": "lɪv",
+    "trans": [
+      {
+        "pos": "v. · 四年级下册（新教材）",
+        "cn": "存活；居住"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Many birds live in these tall trees.",
+        "cn": "许多鸟儿住在这些高树上。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-19",
+    "word": "easy",
+    "phonetic0": "ˈiːzi",
+    "phonetic1": "ˈiːzi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "容易的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mint is very easy to grow.",
+        "cn": "薄荷非常好种。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-20",
+    "word": "star",
+    "phonetic0": "stɑː",
+    "phonetic1": "stɑːr",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "星星"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "These small flowers look like little stars.",
+        "cn": "这些小花看起来像小星星。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-21",
+    "word": "rose",
+    "phonetic0": "rəʊz",
+    "phonetic1": "roʊz",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "玫瑰"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The red rose smells wonderful.",
+        "cn": "这朵红玫瑰闻起来很香。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-22",
+    "word": "those",
+    "phonetic0": "ðəʊz",
+    "phonetic1": "ðoʊz",
+    "trans": [
+      {
+        "pos": "det./pron. · 四年级下册（新教材）",
+        "cn": "那些"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Look at those colourful flowers!",
+        "cn": "看那些五彩缤纷的花！"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-23",
+    "word": "a fruit tree",
+    "phonetic0": "ə fruːt triː",
+    "phonetic1": "ə fruːt triː",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一棵果树"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We planted a fruit tree in the school garden.",
+        "cn": "我们在学校花园里种了一棵果树。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-24",
+    "word": "strong wind",
+    "phonetic0": "strɒŋ wɪnd",
+    "phonetic1": "strɔːŋ wɪnd",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "强风"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bamboo can stand up in the strong wind.",
+        "cn": "竹子能在强风中挺立。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-25",
+    "word": "beautiful flowers",
+    "phonetic0": "ˈbjuːtɪfl ˈflaʊəz",
+    "phonetic1": "ˈbjuːtɪfl ˈflaʊərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "美丽的花"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There are many beautiful flowers in spring.",
+        "cn": "春天里有许多美丽的花。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-26",
+    "word": "green grass",
+    "phonetic0": "ɡriːn ɡrɑːs",
+    "phonetic1": "ɡriːn ɡræs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "绿色的草"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Look at the green grass after the rain.",
+        "cn": "看雨后绿油油的小草。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-27",
+    "word": "green vegetables",
+    "phonetic0": "ɡriːn ˈvedʒtəblz",
+    "phonetic1": "ɡriːn ˈvedʒtəblz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "绿色蔬菜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We grow fresh green vegetables in our garden.",
+        "cn": "我们在花园里种了新鲜的绿色蔬菜。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-28",
+    "word": "an apple tree",
+    "phonetic0": "ən ˈæpl triː",
+    "phonetic1": "ən ˈæpl triː",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一棵苹果树"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is an apple tree near my house.",
+        "cn": "我家附近有一棵苹果树。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-29",
+    "word": "easy to grow",
+    "phonetic0": "ˈiːzi tu ɡrəʊ",
+    "phonetic1": "ˈiːzi tu ɡroʊ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "好种，易活"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Carrots and tomatoes are easy to grow.",
+        "cn": "胡萝卜和西红柿都很好种。"
+      }
+    ],
+    "unit": "Unit 1 · The School Garden"
+  },
+  {
+    "id": "gz_jk_4b-30",
+    "word": "clever",
+    "phonetic0": "ˈklevə",
+    "phonetic1": "ˈklevər",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "聪明的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He is as clever as a fox.",
+        "cn": "他像狐狸一样聪明。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-31",
+    "word": "as",
+    "phonetic0": "æz",
+    "phonetic1": "æz",
+    "trans": [
+      {
+        "pos": "prep./conj. · 四年级下册（新教材）",
+        "cn": "如同；作为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She is as busy as a bee today.",
+        "cn": "她今天忙得像只蜜蜂。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-32",
+    "word": "fox",
+    "phonetic0": "fɒks",
+    "phonetic1": "fɑːks",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "狐狸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The clever fox found a good way.",
+        "cn": "聪明的狐狸想出了一个好办法。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-33",
+    "word": "mouse",
+    "phonetic0": "maʊs",
+    "phonetic1": "maʊs",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "老鼠"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The room is as quiet as a mouse.",
+        "cn": "房间里安静得像老鼠一样。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-34",
+    "word": "busy",
+    "phonetic0": "ˈbɪzi",
+    "phonetic1": "ˈbɪzi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "忙碌的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My mum is busy cooking dinner.",
+        "cn": "妈妈正忙着做晚饭。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-35",
+    "word": "bee",
+    "phonetic0": "biː",
+    "phonetic1": "biː",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "蜜蜂"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A little bee flies from flower to flower.",
+        "cn": "一只小蜜蜂在花丛间飞舞。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-36",
+    "word": "slow",
+    "phonetic0": "sləʊ",
+    "phonetic1": "sloʊ",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "慢的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The turtle is slow but steady.",
+        "cn": "乌龟很慢但很稳。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-37",
+    "word": "honey",
+    "phonetic0": "ˈhʌni",
+    "phonetic1": "ˈhʌni",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "蜂蜜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bees work hard to make sweet honey.",
+        "cn": "蜜蜂辛勤劳动酿造甜美的蜂蜜。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-38",
+    "word": "someone",
+    "phonetic0": "ˈsʌmwʌn",
+    "phonetic1": "ˈsʌmwʌn",
+    "trans": [
+      {
+        "pos": "pron. · 四年级下册（新教材）",
+        "cn": "某人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Someone is knocking on the door.",
+        "cn": "有人正在敲门。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-39",
+    "word": "hold your horses",
+    "phonetic0": "həʊld jɔː ˈhɔːsɪz",
+    "phonetic1": "hoʊld jʊr ˈhɔːrsɪz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "且慢，别着急"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hold your horses! Wait for everyone to arrive.",
+        "cn": "别着急！等大家都到齐再说。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-40",
+    "word": "clever as a fox",
+    "phonetic0": "ˈklevə æz ə fɒks",
+    "phonetic1": "ˈklevər æz ə fɑːks",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "非常聪明"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The little boy is as clever as a fox.",
+        "cn": "这个小男孩非常聪明。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-41",
+    "word": "quiet as a mouse",
+    "phonetic0": "ˈkwaɪət æz ə maʊs",
+    "phonetic1": "ˈkwaɪət æz ə maʊs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "非常安静"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She is as quiet as a mouse in the library.",
+        "cn": "她在图书馆里非常安静。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-42",
+    "word": "busy as a bee",
+    "phonetic0": "ˈbɪzi æz ə biː",
+    "phonetic1": "ˈbɪzi æz ə biː",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "非常忙碌"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My mum is as busy as a bee every morning.",
+        "cn": "我妈妈每天早上都像蜜蜂一样忙碌。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-43",
+    "word": "for example",
+    "phonetic0": "fɔː ɪɡˈzɑːmpl",
+    "phonetic1": "fɔːr ɪɡˈzæmpl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "例如"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Many animals help us, for example, bees make honey.",
+        "cn": "许多动物帮助我们，例如蜜蜂酿蜜。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-44",
+    "word": "slow down",
+    "phonetic0": "sləʊ daʊn",
+    "phonetic1": "sloʊ daʊn",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "慢下来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Slow down and check your answers carefully.",
+        "cn": "慢下来，仔细检查你的答案。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-45",
+    "word": "like a duck to water",
+    "phonetic0": "laɪk ə dʌk tu ˈwɔːtə",
+    "phonetic1": "laɪk ə dʌk tu ˈwɔːtər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "学东西很快"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He took to swimming like a duck to water.",
+        "cn": "他学游泳如鱼得水，非常快。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-46",
+    "word": "eat a horse",
+    "phonetic0": "iːt ə hɔːs",
+    "phonetic1": "iːt ə hɔːrs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "非常饿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I am so hungry that I could eat a horse!",
+        "cn": "我饿极了，感觉能吃下一头牛！"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-47",
+    "word": "rain cats and dogs",
+    "phonetic0": "reɪn kæts ænd dɒɡz",
+    "phonetic1": "reɪn kæts ænd dɔːɡz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "倾盆大雨"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Take an umbrella. It is raining cats and dogs outside.",
+        "cn": "带上伞吧，外面正下着倾盆大雨。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-48",
+    "word": "a black sheep",
+    "phonetic0": "ə blæk ʃiːp",
+    "phonetic1": "ə blæk ʃiːp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "害群之马"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Nobody wants to be a black sheep in the team.",
+        "cn": "没人想成为团队里的害群之马。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-49",
+    "word": "a home bird",
+    "phonetic0": "ə həʊm bɜːd",
+    "phonetic1": "ə hoʊm bɜːrd",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "恋家的人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My grandpa is a home bird who loves staying home.",
+        "cn": "我爷爷是个恋家的人，喜欢待在家里。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-50",
+    "word": "a dark horse",
+    "phonetic0": "ə dɑːk hɔːs",
+    "phonetic1": "ə dɑːrk hɔːrs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一匹黑马"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He was a dark horse and won the running race.",
+        "cn": "他是一匹黑马，赢得了跑步比赛。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-51",
+    "word": "an elephant in the room",
+    "phonetic0": "ən ˈelɪfənt ɪn ðə ruːm",
+    "phonetic1": "ən ˈelɪfənt ɪn ðə ruːm",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "不愿提及的事"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The messy room was an elephant in the room.",
+        "cn": "凌乱的房间是大家都不愿提及的事。"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-52",
+    "word": "lovely weather for ducks",
+    "phonetic0": "ˈlʌvli ˈweðə fɔː dʌks",
+    "phonetic1": "ˈlʌvli ˈweðər fɔːr dʌks",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "雨量很多"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is raining all day—lovely weather for ducks!",
+        "cn": "下了一整天雨，真是鸭子喜欢的雨天！"
+      }
+    ],
+    "unit": "Unit 2 · Busy as a Bee"
+  },
+  {
+    "id": "gz_jk_4b-53",
+    "word": "milk",
+    "phonetic0": "mɪlk",
+    "phonetic1": "mɪlk",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "牛奶"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Drink a glass of milk every morning.",
+        "cn": "每天早上喝一杯牛奶。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-54",
+    "word": "meat",
+    "phonetic0": "miːt",
+    "phonetic1": "miːt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "肉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Eat both vegetables and meat.",
+        "cn": "蔬菜和肉类都要吃。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-55",
+    "word": "egg",
+    "phonetic0": "eɡ",
+    "phonetic1": "eɡ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "鸡蛋"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "An egg gives you good energy.",
+        "cn": "一个鸡蛋能给你提供充足的能量。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-56",
+    "word": "chicken",
+    "phonetic0": "ˈtʃɪkɪn",
+    "phonetic1": "ˈtʃɪkɪn",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "鸡肉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have steamed chicken for lunch.",
+        "cn": "我们午餐吃蒸鸡。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-57",
+    "word": "healthy",
+    "phonetic0": "ˈhelθi",
+    "phonetic1": "ˈhelθi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "健康的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Healthy food helps you grow taller.",
+        "cn": "健康食物帮助你长高。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-58",
+    "word": "enough",
+    "phonetic0": "ɪˈnʌf",
+    "phonetic1": "ɪˈnʌf",
+    "trans": [
+      {
+        "pos": "det./adv. · 四年级下册（新教材）",
+        "cn": "足够的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Get enough sleep every night.",
+        "cn": "每晚保证充足的睡眠。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-59",
+    "word": "eat healthy foods",
+    "phonetic0": "iːt ˈhelθi fuːdz",
+    "phonetic1": "iːt ˈhelθi fuːdz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "吃健康的食物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We should eat healthy foods every day.",
+        "cn": "我们每天都应该吃健康的食物。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-60",
+    "word": "get enough sleep",
+    "phonetic0": "ɡet ɪˈnʌf sliːp",
+    "phonetic1": "ɡet ɪˈnʌf sliːp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "睡眠充足"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Go to bed early so you can get enough sleep.",
+        "cn": "早点睡觉，这样才能保证充足睡眠。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-61",
+    "word": "play sports",
+    "phonetic0": "pleɪ spɔːts",
+    "phonetic1": "pleɪ spɔːrts",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "做运动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Playing sports helps us stay strong and healthy.",
+        "cn": "做运动有助于我们保持强壮和健康。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-62",
+    "word": "grow taller",
+    "phonetic0": "ɡrəʊ ˈtɔːlə",
+    "phonetic1": "ɡroʊ ˈtɔːlər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "长高"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Drink milk and exercise to grow taller.",
+        "cn": "多喝牛奶多锻炼才能长高。"
+      }
+    ],
+    "unit": "Unit 3 · Grow Taller"
+  },
+  {
+    "id": "gz_jk_4b-63",
+    "word": "basketball",
+    "phonetic0": "ˈbɑːskɪtbɔːl",
+    "phonetic1": "ˈbæskɪtbɔːl",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "篮球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We play basketball on Tuesday.",
+        "cn": "我们星期二打篮球。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-64",
+    "word": "ping-pong",
+    "phonetic0": "ˈpɪŋ pɒŋ",
+    "phonetic1": "ˈpɪŋ pɑːŋ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "乒乓球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She plays ping-pong very well.",
+        "cn": "她乒乓球打得非常好。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-65",
+    "word": "month",
+    "phonetic0": "mʌnθ",
+    "phonetic1": "mʌnθ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "月；月份"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I run three times a week this month.",
+        "cn": "这个月我每周跑三次步。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-66",
+    "word": "Tuesday",
+    "phonetic0": "ˈtjuːzdeɪ",
+    "phonetic1": "ˈtuːzdeɪ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "星期二"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have PE class on Tuesday.",
+        "cn": "我们星期二有体育课。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-67",
+    "word": "Wednesday",
+    "phonetic0": "ˈwenzdeɪ",
+    "phonetic1": "ˈwenzdeɪ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "星期三"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us practise swimming on Wednesday.",
+        "cn": "我们星期三练习游泳吧。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-68",
+    "word": "Thursday",
+    "phonetic0": "ˈθɜːzdeɪ",
+    "phonetic1": "ˈθɜːrzdeɪ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "星期四"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "On Thursday, I jump rope with Sam.",
+        "cn": "星期四我和山姆一起跳绳。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-69",
+    "word": "Friday",
+    "phonetic0": "ˈfraɪdeɪ",
+    "phonetic1": "ˈfraɪdeɪ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "星期五"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Friday afternoon is our sports time.",
+        "cn": "星期五下午是我们的运动时间。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-70",
+    "word": "weekend",
+    "phonetic0": "ˌwiːkˈend",
+    "phonetic1": "ˈwiːkend",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "周末"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We go hiking on the weekend.",
+        "cn": "我们周末去徒步。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-71",
+    "word": "play basketball",
+    "phonetic0": "pleɪ ˈbɑːskɪtbɔːl",
+    "phonetic1": "pleɪ ˈbæskɪtbɔːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "打篮球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I play basketball with my friends after school.",
+        "cn": "放学后我和朋友们一起打篮球。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-72",
+    "word": "play football",
+    "phonetic0": "pleɪ ˈfʊtbɔːl",
+    "phonetic1": "pleɪ ˈfʊtbɔːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "踢足球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The boys play football on the grass.",
+        "cn": "男孩们在草地上踢足球。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-73",
+    "word": "go running",
+    "phonetic0": "ɡəʊ ˈrʌnɪŋ",
+    "phonetic1": "ɡoʊ ˈrʌnɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "跑步"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My dad and I go running every morning.",
+        "cn": "我和爸爸每天早上一起去跑步。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-74",
+    "word": "go swimming",
+    "phonetic0": "ɡəʊ ˈswɪmɪŋ",
+    "phonetic1": "ɡoʊ ˈswɪmɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "去游泳"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We often go swimming in summer.",
+        "cn": "我们夏天经常去游泳。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-75",
+    "word": "play ping-pong",
+    "phonetic0": "pleɪ ˈpɪŋ pɒŋ",
+    "phonetic1": "pleɪ ˈpɪŋ pɑːŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "打乒乓球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She can play ping-pong very well.",
+        "cn": "她乒乓球打得非常好。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-76",
+    "word": "once a day",
+    "phonetic0": "wʌns ə deɪ",
+    "phonetic1": "wʌns ə deɪ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "每天一次"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I walk my dog once a day.",
+        "cn": "我每天遛一次狗。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-77",
+    "word": "twice a week",
+    "phonetic0": "twaɪs ə wiːk",
+    "phonetic1": "twaɪs ə wiːk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "每周两次"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I go to the swimming club twice a week.",
+        "cn": "我每周去两次游泳俱乐部。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-78",
+    "word": "twice a month",
+    "phonetic0": "twaɪs ə mʌnθ",
+    "phonetic1": "twaɪs ə mʌnθ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "每月两次"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We visit our grandparents twice a month.",
+        "cn": "我们每个月看望爷爷奶奶两次。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-79",
+    "word": "three times a month",
+    "phonetic0": "θriː taɪmz ə mʌnθ",
+    "phonetic1": "θriː taɪmz ə mʌnθ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "每月三次"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our class has a sports match three times a month.",
+        "cn": "我们班每月举行三次体育比赛。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-80",
+    "word": "every Sunday",
+    "phonetic0": "ˈevri ˈsʌndeɪ",
+    "phonetic1": "ˈevri ˈsʌndeɪ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "每周日"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I play basketball with my cousin every Sunday.",
+        "cn": "我每周日和表哥一起打篮球。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-81",
+    "word": "try it out",
+    "phonetic0": "traɪ ɪt aʊt",
+    "phonetic1": "traɪ ɪt aʊt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "试试"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "This sport looks fun. Let us try it out!",
+        "cn": "这项运动看起来很有趣，我们试试吧！"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-82",
+    "word": "catch up",
+    "phonetic0": "kætʃ ʌp",
+    "phonetic1": "kætʃ ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "赶上"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep practising and you will soon catch up.",
+        "cn": "坚持练习，你很快就能赶上。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-83",
+    "word": "take breaks",
+    "phonetic0": "teɪk breɪks",
+    "phonetic1": "teɪk breɪks",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "休息"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Remember to take breaks and drink water.",
+        "cn": "记得中途休息并补充水分。"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-84",
+    "word": "try your best",
+    "phonetic0": "traɪ jɔː best",
+    "phonetic1": "traɪ jʊr best",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "尽最大努力"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Just try your best and enjoy the game!",
+        "cn": "只要尽最大努力，享受比赛就好！"
+      }
+    ],
+    "unit": "Unit 4 · Let's Do It!"
+  },
+  {
+    "id": "gz_jk_4b-85",
+    "word": "weather",
+    "phonetic0": "ˈweðə",
+    "phonetic1": "ˈweðər",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "天气"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "How is the weather in Guangzhou today?",
+        "cn": "今天广州的天气怎么样？"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-86",
+    "word": "sunny",
+    "phonetic0": "ˈsʌni",
+    "phonetic1": "ˈsʌni",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "晴朗的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is sunny and warm this morning.",
+        "cn": "今天上午阳光明媚又温暖。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-87",
+    "word": "cloudy",
+    "phonetic0": "ˈklaʊdi",
+    "phonetic1": "ˈklaʊdi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "多云的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is cloudy, so it is not too hot.",
+        "cn": "今天多云，所以不太热。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-88",
+    "word": "rainy",
+    "phonetic0": "ˈreɪni",
+    "phonetic1": "ˈreɪni",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "多雨的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Take an umbrella on a rainy day.",
+        "cn": "下雨天记得带伞。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-89",
+    "word": "windy",
+    "phonetic0": "ˈwɪndi",
+    "phonetic1": "ˈwɪndi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "多风的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is windy today. Let us fly a kite!",
+        "cn": "今天有风，我们去放风筝吧！"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-90",
+    "word": "snowy",
+    "phonetic0": "ˈsnəʊi",
+    "phonetic1": "ˈsnoʊi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "下雪的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Winter in Harbin is snowy and white.",
+        "cn": "哈尔滨的冬天白雪皑皑。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-91",
+    "word": "cloud",
+    "phonetic0": "klaʊd",
+    "phonetic1": "klaʊd",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "云"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dark clouds mean it may rain soon.",
+        "cn": "乌云密布意味着可能很快要下雨。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-92",
+    "word": "rain",
+    "phonetic0": "reɪn",
+    "phonetic1": "reɪn",
+    "trans": [
+      {
+        "pos": "n./v. · 四年级下册（新教材）",
+        "cn": "雨；下雨"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We stay inside when it rains.",
+        "cn": "下雨时我们待在室内。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-93",
+    "word": "report",
+    "phonetic0": "rɪˈpɔːt",
+    "phonetic1": "rɪˈpɔːrt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "报告；预报"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Listen to the morning weather report.",
+        "cn": "听一下早上的天气预报。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-94",
+    "word": "ride",
+    "phonetic0": "raɪd",
+    "phonetic1": "raɪd",
+    "trans": [
+      {
+        "pos": "v. · 四年级下册（新教材）",
+        "cn": "骑（车）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us ride bikes in the park.",
+        "cn": "我们去公园骑自行车吧。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-95",
+    "word": "stay",
+    "phonetic0": "steɪ",
+    "phonetic1": "steɪ",
+    "trans": [
+      {
+        "pos": "v. · 四年级下册（新教材）",
+        "cn": "停留；待着"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Stay at home when there is heavy rain.",
+        "cn": "下大雨时待在家里。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-96",
+    "word": "warm",
+    "phonetic0": "wɔːm",
+    "phonetic1": "wɔːrm",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "温暖的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Spring is warm and flowers bloom.",
+        "cn": "春天温暖，百花盛开。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-97",
+    "word": "cool",
+    "phonetic0": "kuːl",
+    "phonetic1": "kuːl",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "凉爽的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Autumn evenings feel nice and cool.",
+        "cn": "秋天的傍晚凉爽宜人。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-98",
+    "word": "warm and windy",
+    "phonetic0": "wɔːm ənd ˈwɪndi",
+    "phonetic1": "wɔːrm ənd ˈwɪndi",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "温暖有风"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Spring is warm and windy in Guangzhou.",
+        "cn": "广州的春天温暖又有风。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-99",
+    "word": "hot and sunny",
+    "phonetic0": "hɒt ənd ˈsʌni",
+    "phonetic1": "hɑːt ənd ˈsʌni",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "炎热晴朗"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is hot and sunny in summer.",
+        "cn": "夏天天气炎热晴朗。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-100",
+    "word": "cold and snowy",
+    "phonetic0": "kəʊld ənd ˈsnəʊi",
+    "phonetic1": "koʊld ənd ˈsnoʊi",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "寒冷多雪"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Winter in Harbin is cold and snowy.",
+        "cn": "哈尔滨的冬天寒冷多雪。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-101",
+    "word": "cool and rainy",
+    "phonetic0": "kuːl ənd ˈreɪni",
+    "phonetic1": "kuːl ənd ˈreɪni",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "凉爽有雨"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Today is cool and rainy, so wear a jacket.",
+        "cn": "今天凉爽有雨，穿件夹克吧。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-102",
+    "word": "fly a kite",
+    "phonetic0": "flaɪ ə kaɪt",
+    "phonetic1": "flaɪ ə kaɪt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "放风筝"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is windy today. Let us go and fly a kite!",
+        "cn": "今天有风，我们去放风筝吧！"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-103",
+    "word": "go to the beach",
+    "phonetic0": "ɡəʊ tu ðə biːtʃ",
+    "phonetic1": "ɡoʊ tu ðə biːtʃ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "去海滩"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We like to go to the beach on sunny days.",
+        "cn": "我们喜欢在晴天去海滩。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-104",
+    "word": "make a snowman",
+    "phonetic0": "meɪk ə ˈsnəʊmæn",
+    "phonetic1": "meɪk ə ˈsnoʊmæn",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "堆雪人"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Children love to make a snowman in winter.",
+        "cn": "孩子们冬天喜欢堆雪人。"
+      }
+    ],
+    "unit": "Unit 5 · How's the Weather?"
+  },
+  {
+    "id": "gz_jk_4b-105",
+    "word": "tidy",
+    "phonetic0": "ˈtaɪdi",
+    "phonetic1": "ˈtaɪdi",
+    "trans": [
+      {
+        "pos": "v./adj. · 四年级下册（新教材）",
+        "cn": "整理；整洁的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us tidy up the closet together.",
+        "cn": "我们一起整理衣柜吧。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-106",
+    "word": "closet",
+    "phonetic0": "ˈklɒzɪt",
+    "phonetic1": "ˈklɑːzət",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "衣柜；壁橱"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hang your coats neatly in the closet.",
+        "cn": "把你的外套整齐地挂进衣柜。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-107",
+    "word": "clothes",
+    "phonetic0": "kləʊðz",
+    "phonetic1": "kloʊðz",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "衣服（复数）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Fold your clean clothes nicely.",
+        "cn": "把干净的衣服叠整齐。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-108",
+    "word": "shirt",
+    "phonetic0": "ʃɜːt",
+    "phonetic1": "ʃɜːrt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "衬衫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Whose white shirt is this?",
+        "cn": "这是谁的白衬衫？"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-109",
+    "word": "skirt",
+    "phonetic0": "skɜːt",
+    "phonetic1": "skɜːrt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "短裙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She puts her blue skirt in the closet.",
+        "cn": "她把蓝色裙子放进衣柜。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-110",
+    "word": "pants",
+    "phonetic0": "pænts",
+    "phonetic1": "pænts",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "裤子（复数）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "These warm pants are for winter.",
+        "cn": "这条厚裤子是冬天穿的。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-111",
+    "word": "sock",
+    "phonetic0": "sɒk",
+    "phonetic1": "sɑːk",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "短袜"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Put the matching socks together.",
+        "cn": "把成对的袜子放在一起。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-112",
+    "word": "shoe",
+    "phonetic0": "ʃuː",
+    "phonetic1": "ʃuː",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "鞋"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Line up your shoes near the door.",
+        "cn": "把鞋子在门边摆整齐。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-113",
+    "word": "clean",
+    "phonetic0": "kliːn",
+    "phonetic1": "kliːn",
+    "trans": [
+      {
+        "pos": "adj./v. · 四年级下册（新教材）",
+        "cn": "干净的；清理"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My closet is clean and neat now.",
+        "cn": "我的衣柜现在既干净又整齐。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-114",
+    "word": "messy",
+    "phonetic0": "ˈmesi",
+    "phonetic1": "ˈmesi",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "凌乱的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "His bedroom looks a bit messy.",
+        "cn": "他的卧室看起来有点乱。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-115",
+    "word": "a light jacket",
+    "phonetic0": "ə laɪt ˈdʒækɪt",
+    "phonetic1": "ə laɪt ˈdʒækɪt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一件薄夹克衫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wear a light jacket on cool mornings.",
+        "cn": "凉爽的早晨穿一件薄夹克衫。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-116",
+    "word": "a pair of shorts",
+    "phonetic0": "ə peə ɒv ʃɔːts",
+    "phonetic1": "ə per ʌv ʃɔːrts",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一条短裤"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He wears a pair of shorts in summer.",
+        "cn": "他夏天穿一条短裤。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-117",
+    "word": "a pair of trousers",
+    "phonetic0": "ə peə ɒv ˈtraʊzəz",
+    "phonetic1": "ə per ʌv ˈtraʊzərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一条裤子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I put a pair of trousers in my closet.",
+        "cn": "我把一条裤子放进了衣柜。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-118",
+    "word": "a red dress",
+    "phonetic0": "ə red dres",
+    "phonetic1": "ə red dres",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一条红色连衣裙"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She is wearing a red dress for the party.",
+        "cn": "她穿着一条红色连衣裙参加聚会。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-119",
+    "word": "take out a T-shirt",
+    "phonetic0": "teɪk aʊt ə ˈtiː ʃɜːt",
+    "phonetic1": "teɪk aʊt ə ˈtiː ʃɜːrt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "拿出一件T恤"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please take out a T-shirt from the drawer.",
+        "cn": "请从抽屉里拿出一件T恤。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-120",
+    "word": "hang up",
+    "phonetic0": "hæŋ ʌp",
+    "phonetic1": "hæŋ ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "挂起来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hang up your coat in the closet.",
+        "cn": "把你的外套挂进衣柜里。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-121",
+    "word": "put away the sweaters",
+    "phonetic0": "pʊt əˈweɪ ðə ˈswetəz",
+    "phonetic1": "pʊt əˈweɪ ðə ˈswetərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "把毛衣收起来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Spring is here. Let us put away the sweaters.",
+        "cn": "春天来了，我们把毛衣收起来吧。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-122",
+    "word": "fold a sweater",
+    "phonetic0": "fəʊld ə ˈswetə",
+    "phonetic1": "foʊld ə ˈswetər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "叠起一件毛衣"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I know how to fold a sweater neatly.",
+        "cn": "我知道怎样把毛衣叠整齐。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-123",
+    "word": "put them into a drawer",
+    "phonetic0": "pʊt ðəm ˈɪntu ə drɔːə",
+    "phonetic1": "pʊt ðəm ˈɪntu ə drɔːr",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "把它们放进一个抽屉里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Fold your socks and put them into a drawer.",
+        "cn": "把袜子叠好放进抽屉里。"
+      }
+    ],
+    "unit": "Unit 6 · Tidy Up My Closet"
+  },
+  {
+    "id": "gz_jk_4b-124",
+    "word": "call",
+    "phonetic0": "kɔːl",
+    "phonetic1": "kɔːl",
+    "trans": [
+      {
+        "pos": "v./n. · 四年级下册（新教材）",
+        "cn": "打电话；叫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us make a call to Grandma.",
+        "cn": "我们给奶奶打个电话吧。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-125",
+    "word": "phone",
+    "phonetic0": "fəʊn",
+    "phonetic1": "foʊn",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "电话；手机"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Answer the phone politely.",
+        "cn": "礼貌地接听电话。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-126",
+    "word": "message",
+    "phonetic0": "ˈmesɪdʒ",
+    "phonetic1": "ˈmesɪdʒ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "消息；留言"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Can I take a message for you?",
+        "cn": "需要我帮你留个口信吗？"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-127",
+    "word": "later",
+    "phonetic0": "ˈleɪtə",
+    "phonetic1": "ˈleɪtər",
+    "trans": [
+      {
+        "pos": "adv. · 四年级下册（新教材）",
+        "cn": "稍后；以后"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I will call you back later.",
+        "cn": "我稍后再给你回电话。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-128",
+    "word": "wrong",
+    "phonetic0": "rɒŋ",
+    "phonetic1": "rɔːŋ",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "错误的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sorry, you have the wrong number.",
+        "cn": "抱歉，你打错电话号码了。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-129",
+    "word": "number",
+    "phonetic0": "ˈnʌmbə",
+    "phonetic1": "ˈnʌmbər",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "号码；数字"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Check the phone number carefully.",
+        "cn": "仔细核对一下电话号码。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-130",
+    "word": "hear",
+    "phonetic0": "hɪə",
+    "phonetic1": "hɪr",
+    "trans": [
+      {
+        "pos": "v. · 四年级下册（新教材）",
+        "cn": "听见"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can hear you clearly now.",
+        "cn": "我现在能清楚地听到你说话。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-131",
+    "word": "Beijing time",
+    "phonetic0": "beɪˈdʒɪŋ taɪm",
+    "phonetic1": "beɪˈdʒɪŋ taɪm",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "北京时间"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is eight o-clock in the evening, Beijing time.",
+        "cn": "现在是北京时间晚上八点。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-132",
+    "word": "cook dinner",
+    "phonetic0": "kʊk ˈdɪnə",
+    "phonetic1": "kʊk ˈdɪnər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "做晚饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My mum is cooking dinner in the kitchen.",
+        "cn": "我妈妈正在厨房里做晚饭。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-133",
+    "word": "have lunch",
+    "phonetic0": "hæv lʌntʃ",
+    "phonetic1": "hæv lʌntʃ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "吃午饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We usually have lunch at twelve.",
+        "cn": "我们通常在十二点吃午饭。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-134",
+    "word": "have class",
+    "phonetic0": "hæv klɑːs",
+    "phonetic1": "hæv klæs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "上课"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Students have class in the morning.",
+        "cn": "学生们在上午上课。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-135",
+    "word": "time difference",
+    "phonetic0": "taɪm ˈdɪfrəns",
+    "phonetic1": "taɪm ˈdɪfrəns",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "时差"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is a time difference between Beijing and London.",
+        "cn": "北京和伦敦之间有时差。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-136",
+    "word": "have tea",
+    "phonetic0": "hæv tiː",
+    "phonetic1": "hæv tiː",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "喝茶"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My grandparents like to have tea in the afternoon.",
+        "cn": "我爷爷奶奶喜欢下午喝茶。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-137",
+    "word": "have a video call",
+    "phonetic0": "hæv ə ˈvɪdiəʊ kɔːl",
+    "phonetic1": "hæv ə ˈvɪdioʊ kɔːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "打视频电话"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We have a video call with my aunt every weekend.",
+        "cn": "我们每周末和阿姨打视频电话。"
+      }
+    ],
+    "unit": "Unit 7 · Let's Make a Call!"
+  },
+  {
+    "id": "gz_jk_4b-138",
+    "word": "place",
+    "phonetic0": "pleɪs",
+    "phonetic1": "pleɪs",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "地方；场所"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guangzhou is a great place to live.",
+        "cn": "广州是一个非常适合居住的地方。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-139",
+    "word": "city",
+    "phonetic0": "ˈsɪti",
+    "phonetic1": "ˈsɪti",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "城市"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our city has many beautiful parks.",
+        "cn": "我们的城市有许多美丽的公园。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-140",
+    "word": "town",
+    "phonetic0": "taʊn",
+    "phonetic1": "taʊn",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "城镇"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My grandparents live in a quiet town.",
+        "cn": "我祖父母住在一个安静的小镇上。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-141",
+    "word": "quiet",
+    "phonetic0": "ˈkwaɪət",
+    "phonetic1": "ˈkwaɪət",
+    "trans": [
+      {
+        "pos": "adj. · 四年级下册（新教材）",
+        "cn": "安静的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The park is quiet in the early morning.",
+        "cn": "清晨的公园非常安静。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-142",
+    "word": "market",
+    "phonetic0": "ˈmɑːkɪt",
+    "phonetic1": "ˈmɑːrkɪt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "市场；集市"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We buy fresh fruit at the market.",
+        "cn": "我们在市场买新鲜水果。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-143",
+    "word": "supermarket",
+    "phonetic0": "ˈsuːpəmɑːkɪt",
+    "phonetic1": "ˈsuːpərmɑːrkɪt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "超市"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is a big supermarket near my home.",
+        "cn": "我家附近有一家大超市。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-144",
+    "word": "restaurant",
+    "phonetic0": "ˈrestrɒnt",
+    "phonetic1": "ˈrestrɑːnt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "餐馆"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We eat dim sum at a local restaurant.",
+        "cn": "我们在本地餐馆吃早茶点心。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-145",
+    "word": "cinema",
+    "phonetic0": "ˈsɪnəmə",
+    "phonetic1": "ˈsɪnəmə",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "电影院"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We watch a cartoon at the cinema.",
+        "cn": "我们在电影院看动画片。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-146",
+    "word": "hospital",
+    "phonetic0": "ˈhɒspɪtl",
+    "phonetic1": "ˈhɑːspɪtl",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "医院"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is a hospital across the street.",
+        "cn": "街对面有一家医院。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-147",
+    "word": "park",
+    "phonetic0": "pɑːk",
+    "phonetic1": "pɑːrk",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "公园"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We walk in the park after dinner.",
+        "cn": "我们晚饭后在公园散步。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-148",
+    "word": "shopping mall",
+    "phonetic0": "ˈʃɒpɪŋ mɔːl",
+    "phonetic1": "ˈʃɑːpɪŋ mɔːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "购物中心"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "There is a big shopping mall near our home.",
+        "cn": "我们家附近有一个大购物中心。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-149",
+    "word": "farmers' market",
+    "phonetic0": "ˈfɑːməz ˈmɑːkɪt",
+    "phonetic1": "ˈfɑːrmərz ˈmɑːrkɪt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "农贸市场"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We buy fresh vegetables at the farmers' market.",
+        "cn": "我们在农贸市场买新鲜蔬菜。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-150",
+    "word": "take a walk",
+    "phonetic0": "teɪk ə wɔːk",
+    "phonetic1": "teɪk ə wɔːk",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "散步"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "People like to take a walk in the quiet park.",
+        "cn": "人们喜欢在安静的公园里散步。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-151",
+    "word": "watch a film",
+    "phonetic0": "wɒtʃ ə fɪlm",
+    "phonetic1": "wɑːtʃ ə fɪlm",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "看电影"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us watch a film at the cinema on Saturday.",
+        "cn": "周六我们去电影院看电影吧。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-152",
+    "word": "have a meal",
+    "phonetic0": "hæv ə miːl",
+    "phonetic1": "hæv ə miːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "吃饭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We can have a meal at that nice restaurant.",
+        "cn": "我们可以在那家不错的餐厅吃饭。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-153",
+    "word": "see a doctor",
+    "phonetic0": "siː ə ˈdɒktə",
+    "phonetic1": "siː ə ˈdɑːktər",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "看医生"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "You can see a doctor at the hospital nearby.",
+        "cn": "你可以去附近的医院看医生。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "id": "gz_jk_4b-154",
+    "word": "go shopping",
+    "phonetic0": "ɡəʊ ˈʃɒpɪŋ",
+    "phonetic1": "ɡoʊ ˈʃɑːpɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "购物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My mum and I often go shopping on weekends.",
+        "cn": "我和妈妈周末经常去购物。"
+      }
+    ],
+    "unit": "Unit 8 · The Best Place to Live"
+  },
+  {
+    "word": "tour",
+    "phonetic0": "tʊə",
+    "phonetic1": "tʊr",
+    "trans": [
+      {
+        "pos": "n./v. · 四年级下册（新教材）",
+        "cn": "游览；观光；旅行"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We went on a guided tour of the city.",
+        "cn": "我们参加了一次城市导览游。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-155"
+  },
+  {
+    "word": "trip",
+    "phonetic0": "trɪp",
+    "phonetic1": "trɪp",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "旅行；行程"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wish you a happy trip!",
+        "cn": "祝你旅途愉快！"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-156"
+  },
+  {
+    "word": "tennis",
+    "phonetic0": "ˈtenɪs",
+    "phonetic1": "ˈtenɪs",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "网球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "They play tennis together on weekends.",
+        "cn": "他们周末一起打网球。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-157"
+  },
+  {
+    "word": "ball",
+    "phonetic0": "bɔːl",
+    "phonetic1": "bɔːl",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The cute bear cub is as round as a ball.",
+        "cn": "这只可爱的小熊像球一样圆。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-158"
+  },
+  {
+    "word": "climb",
+    "phonetic0": "klaɪm",
+    "phonetic1": "klaɪm",
+    "trans": [
+      {
+        "pos": "v. · 四年级下册（新教材）",
+        "cn": "攀爬；爬"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Koalas are very good at climbing trees.",
+        "cn": "考拉非常擅长爬树。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-159"
+  },
+  {
+    "word": "sandwich",
+    "phonetic0": "ˈsænwɪtʃ",
+    "phonetic1": "ˈsænwɪtʃ",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "三明治"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I packed a fresh sandwich for our picnic.",
+        "cn": "我为野餐准备了一个新鲜的三明治。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-160"
+  },
+  {
+    "word": "salt",
+    "phonetic0": "sɔːlt",
+    "phonetic1": "sɔːlt",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "盐；食盐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a little salt to the soup.",
+        "cn": "往汤里加一点盐。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-161"
+  },
+  {
+    "word": "oil",
+    "phonetic0": "ɔɪl",
+    "phonetic1": "ɔɪl",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "油；食用油"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a little cooking oil when making eggs.",
+        "cn": "煎鸡蛋时用一点食用油。"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-162"
+  },
+  {
+    "word": "juice",
+    "phonetic0": "dʒuːs",
+    "phonetic1": "dʒuːs",
+    "trans": [
+      {
+        "pos": "n. · 四年级下册（新教材）",
+        "cn": "果汁；汁"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Would you like a glass of orange juice?",
+        "cn": "你想来一杯橙汁吗？"
+      }
+    ],
+    "unit": "Review · A Happy Trip",
+    "id": "gz_jk_4b-163"
+  },
+  {
+    "id": "gz_jk_4b-164",
+    "word": "a dinner party",
+    "phonetic0": "ə ˈdɪnə ˈpɑːti",
+    "phonetic1": "ə ˈdɪnər ˈpɑːrti",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一次晚宴"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our friends invited us to a dinner party.",
+        "cn": "朋友们邀请我们参加一次晚宴。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-165",
+    "word": "grow flowers",
+    "phonetic0": "ɡrəʊ ˈflaʊəz",
+    "phonetic1": "ɡroʊ ˈflaʊərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "养花"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "My grandma loves to grow flowers in her garden.",
+        "cn": "我奶奶喜欢在花园里养花。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-166",
+    "word": "eat hamburgers",
+    "phonetic0": "iːt ˈhæmbɜːɡəz",
+    "phonetic1": "iːt ˈhæmbɜːrɡərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "吃汉堡"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We seldom eat hamburgers because we prefer healthy food.",
+        "cn": "我们很少吃汉堡，因为我们更喜欢健康食物。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-167",
+    "word": "learn kung fu",
+    "phonetic0": "lɜːn kʌŋ fuː",
+    "phonetic1": "lɜːrn kʌŋ fuː",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "学习功夫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He wants to learn kung fu in China.",
+        "cn": "他想在中国学习功夫。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-168",
+    "word": "play tennis",
+    "phonetic0": "pleɪ ˈtenɪs",
+    "phonetic1": "pleɪ ˈtenɪs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "打网球"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "They play tennis together every Saturday.",
+        "cn": "他们每周六一起打网球。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-169",
+    "word": "draw pictures",
+    "phonetic0": "drɔː ˈpɪktʃəz",
+    "phonetic1": "drɔː ˈpɪktʃərz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "画画"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I like to draw pictures during my trip.",
+        "cn": "我喜欢在旅途中画画。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-170",
+    "word": "as round as a ball",
+    "phonetic0": "æz raʊnd æz ə bɔːl",
+    "phonetic1": "æz raʊnd æz ə bɔːl",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "像球一样圆"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The cute bear cub is as round as a ball.",
+        "cn": "这只可爱的小熊像球一样圆滚滚的。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-171",
+    "word": "funny and cute",
+    "phonetic0": "ˈfʌni ənd kjuːt",
+    "phonetic1": "ˈfʌni ənd kjuːt",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "有趣又可爱"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The baby koalas are funny and cute.",
+        "cn": "小考拉宝宝既有趣又可爱。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-172",
+    "word": "good at climbing",
+    "phonetic0": "ɡʊd æt ˈklaɪmɪŋ",
+    "phonetic1": "ɡʊd æt ˈklaɪmɪŋ",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "擅长攀爬"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Monkeys and koalas are good at climbing.",
+        "cn": "猴子和考拉都很擅长攀爬。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-173",
+    "word": "sit on the trees",
+    "phonetic0": "sɪt ɒn ðə triːz",
+    "phonetic1": "sɪt ɑːn ðə triːz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "坐在树上"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Koalas love to sit on the trees and sleep.",
+        "cn": "考拉喜欢坐在树上睡觉。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-174",
+    "word": "a box of eggs",
+    "phonetic0": "ə bɒks ɒv eɡz",
+    "phonetic1": "ə bɑːks ʌv eɡz",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "一盒鸡蛋"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Please buy a box of eggs from the market.",
+        "cn": "请从市场买一盒鸡蛋回来。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  },
+  {
+    "id": "gz_jk_4b-175",
+    "word": "orange juice",
+    "phonetic0": "ˈɒrɪndʒ dʒuːs",
+    "phonetic1": "ˈɔːrɪndʒ dʒuːs",
+    "trans": [
+      {
+        "pos": "phr. · 四年级下册（新教材）",
+        "cn": "橙汁"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I have a glass of orange juice for breakfast.",
+        "cn": "我早餐喝一杯橙汁。"
+      }
+    ],
+    "unit": "Review · A Happy Trip"
+  }
+]

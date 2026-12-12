@@ -1,0 +1,914 @@
+[
+  {
+    "id": "gz_jk_6a-1",
+    "word": "angry",
+    "phonetic0": "ˈæŋɡri",
+    "phonetic1": "ˈæŋɡri",
+    "trans": [
+      {
+        "pos": "adj. · 六年级上册（新教材）",
+        "cn": "生气的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is normal to feel angry sometimes.",
+        "cn": "有时候感到生气是很正常的。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-2",
+    "word": "feeling",
+    "phonetic0": "ˈfiːlɪŋ",
+    "phonetic1": "ˈfiːlɪŋ",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "感受；情绪"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Learn to express your feelings calmly.",
+        "cn": "学会平静地表达你的情绪。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-3",
+    "word": "calm",
+    "phonetic0": "kɑːm",
+    "phonetic1": "kɑːm",
+    "trans": [
+      {
+        "pos": "adj./v. · 六年级上册（新教材）",
+        "cn": "平静的；使冷静"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Stay calm before you speak.",
+        "cn": "说话前先保持冷静。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-4",
+    "word": "breath",
+    "phonetic0": "breθ",
+    "phonetic1": "breθ",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "呼吸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Take a deep breath and count to ten.",
+        "cn": "深呼吸，数到十。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-5",
+    "word": "upset",
+    "phonetic0": "ʌpˈset",
+    "phonetic1": "ʌpˈset",
+    "trans": [
+      {
+        "pos": "adj. · 六年级上册（新教材）",
+        "cn": "难过的；心烦的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He felt upset when he lost the game.",
+        "cn": "输掉比赛时他感到很沮丧。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-6",
+    "word": "calm down",
+    "phonetic0": "kɑːm daʊn",
+    "phonetic1": "kɑːm daʊn",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "冷静下来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Walk outside to help yourself calm down.",
+        "cn": "到外面走走让自己冷静下来。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-7",
+    "word": "take a deep breath",
+    "phonetic0": "teɪk ə diːp breθ",
+    "phonetic1": "teɪk ə diːp breθ",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "深呼吸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Take a deep breath when you feel angry.",
+        "cn": "生气时做一次深呼吸。"
+      }
+    ],
+    "unit": "Unit 1 · I Am Angry"
+  },
+  {
+    "id": "gz_jk_6a-8",
+    "word": "forgive",
+    "phonetic0": "fəˈɡɪv",
+    "phonetic1": "fərˈɡɪv",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "原谅"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is kind to forgive a friend's mistake.",
+        "cn": "原谅朋友的过错是一种善意。"
+      }
+    ],
+    "unit": "Unit 2 · Talk It Out"
+  },
+  {
+    "id": "gz_jk_6a-9",
+    "word": "honest",
+    "phonetic0": "ˈɒnɪst",
+    "phonetic1": "ˈɑːnɪst",
+    "trans": [
+      {
+        "pos": "adj. · 六年级上册（新教材）",
+        "cn": "诚实的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be honest about how you feel.",
+        "cn": "坦诚地说出你的感受。"
+      }
+    ],
+    "unit": "Unit 2 · Talk It Out"
+  },
+  {
+    "id": "gz_jk_6a-10",
+    "word": "advice",
+    "phonetic0": "ədˈvaɪs",
+    "phonetic1": "ədˈvaɪs",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "建议"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Thank you for your helpful advice.",
+        "cn": "谢谢你中肯的建议。"
+      }
+    ],
+    "unit": "Unit 2 · Talk It Out"
+  },
+  {
+    "id": "gz_jk_6a-11",
+    "word": "explain",
+    "phonetic0": "ɪkˈspleɪn",
+    "phonetic1": "ɪkˈspleɪn",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "解释"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me explain what really happened.",
+        "cn": "让我解释一下究竟发生了什么。"
+      }
+    ],
+    "unit": "Unit 2 · Talk It Out"
+  },
+  {
+    "id": "gz_jk_6a-12",
+    "word": "talk it out",
+    "phonetic0": "tɔːk ɪt aʊt",
+    "phonetic1": "tɔːk ɪt aʊt",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "把话说开；沟通解决"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Good friends talk it out instead of fighting.",
+        "cn": "好朋友会把话说开，而不是吵架。"
+      }
+    ],
+    "unit": "Unit 2 · Talk It Out"
+  },
+  {
+    "id": "gz_jk_6a-13",
+    "word": "say sorry",
+    "phonetic0": "seɪ ˈsɒri",
+    "phonetic1": "seɪ ˈsɑːri",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "道歉"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Be brave enough to say sorry.",
+        "cn": "要勇敢地向别人道歉。"
+      }
+    ],
+    "unit": "Unit 2 · Talk It Out"
+  },
+  {
+    "id": "gz_jk_6a-14",
+    "word": "team",
+    "phonetic0": "tiːm",
+    "phonetic1": "tiːm",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "团队；小组"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Our team finished the project on time.",
+        "cn": "我们小组按时完成了项目。"
+      }
+    ],
+    "unit": "Unit 3 · Work It Out Together"
+  },
+  {
+    "id": "gz_jk_6a-15",
+    "word": "teamwork",
+    "phonetic0": "ˈtiːmwɜːk",
+    "phonetic1": "ˈtiːmwɜːrk",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "团队合作"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Great teamwork makes hard jobs easier.",
+        "cn": "出色的团队合作让难题变简单。"
+      }
+    ],
+    "unit": "Unit 3 · Work It Out Together"
+  },
+  {
+    "id": "gz_jk_6a-16",
+    "word": "solve",
+    "phonetic0": "sɒlv",
+    "phonetic1": "sɑːlv",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "解决"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Together we can solve this problem.",
+        "cn": "齐心协力我们就能解决这个问题。"
+      }
+    ],
+    "unit": "Unit 3 · Work It Out Together"
+  },
+  {
+    "id": "gz_jk_6a-17",
+    "word": "role",
+    "phonetic0": "rəʊl",
+    "phonetic1": "roʊl",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "角色；职责"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Everyone plays an important role in the group.",
+        "cn": "每个人在小组中都扮演重要角色。"
+      }
+    ],
+    "unit": "Unit 3 · Work It Out Together"
+  },
+  {
+    "id": "gz_jk_6a-18",
+    "word": "goal",
+    "phonetic0": "ɡəʊl",
+    "phonetic1": "ɡoʊl",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "目标"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We share the same clear goal.",
+        "cn": "我们有着同样清晰的目标。"
+      }
+    ],
+    "unit": "Unit 3 · Work It Out Together"
+  },
+  {
+    "id": "gz_jk_6a-19",
+    "word": "work it out",
+    "phonetic0": "wɜːk ɪt aʊt",
+    "phonetic1": "wɜːrk ɪt aʊt",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "共同解决；想出办法"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let us work it out together.",
+        "cn": "让我们一起把问题解决掉。"
+      }
+    ],
+    "unit": "Unit 3 · Work It Out Together"
+  },
+  {
+    "id": "gz_jk_6a-20",
+    "word": "pet",
+    "phonetic0": "pet",
+    "phonetic1": "pet",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "宠物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keeping a pet takes time and love.",
+        "cn": "养宠物需要时间和爱心。"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-21",
+    "word": "feed",
+    "phonetic0": "fiːd",
+    "phonetic1": "fiːd",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "喂养"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Remember to feed the cat twice a day.",
+        "cn": "记得每天喂两次猫。"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-22",
+    "word": "walk",
+    "phonetic0": "wɔːk",
+    "phonetic1": "wɔːk",
+    "trans": [
+      {
+        "pos": "v./n. · 六年级上册（新教材）",
+        "cn": "遛（狗）；步行"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dogs need someone to walk them every day.",
+        "cn": "狗狗需要每天有人带出去遛。"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-23",
+    "word": "cost",
+    "phonetic0": "kɒst",
+    "phonetic1": "kɔːst",
+    "trans": [
+      {
+        "pos": "v./n. · 六年级上册（新教材）",
+        "cn": "花费；费用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pet food and toys cost money.",
+        "cn": "宠物食品和玩具都需要花钱。"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-24",
+    "word": "noise",
+    "phonetic0": "nɔɪz",
+    "phonetic1": "nɔɪz",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "噪音；响声"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Cats usually make very little noise.",
+        "cn": "猫咪通常很少制造噪音。"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-25",
+    "word": "walk the dog",
+    "phonetic0": "wɔːk ðə dɒɡ",
+    "phonetic1": "wɔːk ðə dɔːɡ",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "遛狗"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I walk the dog in the park every evening.",
+        "cn": "我每天傍晚去公园遛狗。"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-26",
+    "word": "take care of",
+    "phonetic0": "teɪk keə əv",
+    "phonetic1": "teɪk ker əv",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "照顾；照料"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Are you ready to take care of a pet?",
+        "cn": "你准备好照顾一只宠物了吗？"
+      }
+    ],
+    "unit": "Unit 4 · Cat or Dog?"
+  },
+  {
+    "id": "gz_jk_6a-27",
+    "word": "smart",
+    "phonetic0": "smɑːt",
+    "phonetic1": "smɑːrt",
+    "trans": [
+      {
+        "pos": "adj. · 六年级上册（新教材）",
+        "cn": "精明的；理智的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A smart buyer compares prices first.",
+        "cn": "理智的买家会先比较价格。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-28",
+    "word": "buyer",
+    "phonetic0": "ˈbaɪə",
+    "phonetic1": "ˈbaɪər",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "买方；消费者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Think like a smart buyer before paying.",
+        "cn": "付款前要像聪明的消费者一样思考。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-29",
+    "word": "list",
+    "phonetic0": "lɪst",
+    "phonetic1": "lɪst",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "清单"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Make a shopping list before going out.",
+        "cn": "出门前先列一份购物清单。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-30",
+    "word": "shop",
+    "phonetic0": "ʃɒp",
+    "phonetic1": "ʃɑːp",
+    "trans": [
+      {
+        "pos": "v./n. · 六年级上册（新教材）",
+        "cn": "购物；商店"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We shop at the supermarket on Sunday.",
+        "cn": "我们星期日去超市购物。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-31",
+    "word": "save",
+    "phonetic0": "seɪv",
+    "phonetic1": "seɪv",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "节省；存（钱）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Save your pocket money for things you need.",
+        "cn": "把零花钱存起来买真正需要的东西。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-32",
+    "word": "expensive",
+    "phonetic0": "ɪkˈspensɪv",
+    "phonetic1": "ɪkˈspensɪv",
+    "trans": [
+      {
+        "pos": "adj. · 六年级上册（新教材）",
+        "cn": "昂贵的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "That toy is too expensive.",
+        "cn": "那个玩具太贵了。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-33",
+    "word": "cheap",
+    "phonetic0": "tʃiːp",
+    "phonetic1": "tʃiːp",
+    "trans": [
+      {
+        "pos": "adj. · 六年级上册（新教材）",
+        "cn": "便宜的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Check the quality even if it is cheap.",
+        "cn": "即使便宜也要检查质量。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-34",
+    "word": "shop smart",
+    "phonetic0": "ʃɒp smɑːt",
+    "phonetic1": "ʃɑːp smɑːrt",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "理智购物"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do you really need it or just want it? Shop smart!",
+        "cn": "你是真的需要还是仅仅想要？要理智购物！"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-35",
+    "word": "shopping list",
+    "phonetic0": "ˈʃɒpɪŋ lɪst",
+    "phonetic1": "ˈʃɑːpɪŋ lɪst",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "购物清单"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A shopping list helps you save money.",
+        "cn": "购物清单能帮你省钱。"
+      }
+    ],
+    "unit": "Unit 5 · Shop Smart"
+  },
+  {
+    "id": "gz_jk_6a-36",
+    "word": "protect",
+    "phonetic0": "prəˈtekt",
+    "phonetic1": "prəˈtekt",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "保护"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Everyone should protect the earth.",
+        "cn": "每个人都应该保护地球。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-37",
+    "word": "environment",
+    "phonetic0": "ɪnˈvaɪrənmənt",
+    "phonetic1": "ɪnˈvaɪrənmənt",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "环境"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep our environment clean and green.",
+        "cn": "保持我们的环境干净环保。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-38",
+    "word": "recycle",
+    "phonetic0": "ˌriːˈsaɪkl",
+    "phonetic1": "ˌriːˈsaɪkl",
+    "trans": [
+      {
+        "pos": "v. · 六年级上册（新教材）",
+        "cn": "回收利用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "We recycle paper and plastic bottles.",
+        "cn": "我们回收利用纸张和塑料瓶。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-39",
+    "word": "waste",
+    "phonetic0": "weɪst",
+    "phonetic1": "weɪst",
+    "trans": [
+      {
+        "pos": "v./n. · 六年级上册（新教材）",
+        "cn": "浪费"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do not waste water or electricity.",
+        "cn": "不要浪费水电。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-40",
+    "word": "plastic",
+    "phonetic0": "ˈplæstɪk",
+    "phonetic1": "ˈplæstɪk",
+    "trans": [
+      {
+        "pos": "n./adj. · 六年级上册（新教材）",
+        "cn": "塑料（的）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use fewer plastic bags when shopping.",
+        "cn": "购物时少用塑料袋。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-41",
+    "word": "bag",
+    "phonetic0": "bæɡ",
+    "phonetic1": "bæɡ",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "袋子"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bring your own cloth bag to the store.",
+        "cn": "去商店时自带布袋。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-42",
+    "word": "keep it green",
+    "phonetic0": "kiːp ɪt ɡriːn",
+    "phonetic1": "kiːp ɪt ɡriːn",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "保持绿色环保"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Small habits every day help keep it green.",
+        "cn": "每天的小习惯有助于保持绿色环保。"
+      }
+    ],
+    "unit": "Unit 6 · Keep It Green"
+  },
+  {
+    "id": "gz_jk_6a-43",
+    "word": "helmet",
+    "phonetic0": "ˈhelmɪt",
+    "phonetic1": "ˈhelmɪt",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "头盔"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Always wear a helmet when riding a bike.",
+        "cn": "骑自行车时一定要戴头盔。"
+      }
+    ],
+    "unit": "Unit 7 · Play It Safe"
+  },
+  {
+    "id": "gz_jk_6a-44",
+    "word": "hurt",
+    "phonetic0": "hɜːt",
+    "phonetic1": "hɜːrt",
+    "trans": [
+      {
+        "pos": "v./adj. · 六年级上册（新教材）",
+        "cn": "受伤；疼痛"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Stretch carefully so you do not get hurt.",
+        "cn": "认真热身以免受伤。"
+      }
+    ],
+    "unit": "Unit 7 · Play It Safe"
+  },
+  {
+    "id": "gz_jk_6a-45",
+    "word": "accident",
+    "phonetic0": "ˈæksɪdənt",
+    "phonetic1": "ˈæksɪdənt",
+    "trans": [
+      {
+        "pos": "n. · 六年级上册（新教材）",
+        "cn": "事故；意外"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Following safety rules prevents accidents.",
+        "cn": "遵守安全规则可以预防意外。"
+      }
+    ],
+    "unit": "Unit 7 · Play It Safe"
+  },
+  {
+    "id": "gz_jk_6a-46",
+    "word": "play it safe",
+    "phonetic0": "pleɪ ɪt seɪf",
+    "phonetic1": "pleɪ ɪt seɪf",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "注意安全；稳妥行事"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Play it safe whenever you do sports.",
+        "cn": "无论何时运动都要注意安全。"
+      }
+    ],
+    "unit": "Unit 7 · Play It Safe"
+  },
+  {
+    "id": "gz_jk_6a-47",
+    "word": "warm up",
+    "phonetic0": "wɔːm ʌp",
+    "phonetic1": "wɔːrm ʌp",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "热身"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Always warm up before running.",
+        "cn": "跑步前一定要先热身。"
+      }
+    ],
+    "unit": "Unit 7 · Play It Safe"
+  },
+  {
+    "id": "gz_jk_6a-48",
+    "word": "wear a helmet",
+    "phonetic0": "weə ə ˈhelmɪt",
+    "phonetic1": "wer ə ˈhelmɪt",
+    "trans": [
+      {
+        "pos": "phr. · 六年级上册（新教材）",
+        "cn": "戴头盔"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wear a helmet when skateboarding.",
+        "cn": "玩滑板时要戴头盔。"
+      }
+    ],
+    "unit": "Unit 7 · Play It Safe"
+  }
+]
